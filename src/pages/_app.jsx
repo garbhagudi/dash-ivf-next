@@ -1,57 +1,3 @@
-// import dynamic from 'next/dynamic';
-// import { ThemeUIProvider, Flex } from 'theme-ui';
-// import theme from 'theme';
-// import '../styles/globals.css';
-// import { DM_Sans } from 'next/font/google';
-// import { useRouter } from 'next/router';
-
-// const dmSans = DM_Sans({
-//   weight: ['400', '500', '600', '700', '800'],
-//   subsets: ['latin'],
-//   style: ['normal'],
-// });
-
-// // Dynamically load non-essential components
-// const SalesIQ = dynamic(() => import('components/SalesIQ'), {
-//   ssr: false,
-//   // loading: () => null, // Optional loading state
-// });
-// const FloatPhone = dynamic(() => import('components/phoneFloat'), {
-//   ssr: false,
-//   // loading: () => null,
-// });
-// const Footer = dynamic(() => import('components/footer/footer'), {
-//   ssr: false,
-//   // loading: () => null,
-// });
-// function MyApp({ Component, pageProps }) {
-//   const router = useRouter();
-
-//   return (
-//     <ThemeUIProvider theme={theme}>
-//       <Flex
-//         sx={{
-//           minHeight: '100vh',
-//           flexDirection: 'column',
-//           justifyContent: 'space-between',
-//         }}
-//       >
-//         {/* Main component */}
-//         <main sx={{ variant: 'layout.main' }} className={dmSans.className}>
-//           <Component {...pageProps} />
-//         </main>
-
-//         {/* Defer loading of less critical components */}
-//         <FloatPhone />
-//         {router.pathname !== '/ivf/treatment-cost' && <SalesIQ />}
-//         <Footer />
-//       </Flex>
-//     </ThemeUIProvider>
-//   );
-// }
-
-// export default MyApp;
-
 import dynamic from 'next/dynamic';
 import { ThemeUIProvider, Flex } from 'theme-ui';
 import theme from 'theme';
@@ -78,18 +24,19 @@ const SalesIQLandingNext = dynamic(
 const FloatPhone = dynamic(() => import('components/phoneFloat'), {
   ssr: false,
 });
-const FloatRequestCallBack = dynamic(
-  () => import('components/FloatRequestCallBack'),
-  { ssr: false },
-);
+// const FloatRequestCallBack = dynamic(
+//   () => import('components/FloatRequestCallBack'),
+//   { ssr: false },
+// );
 
-/**
- * Marketing tags (GTM, Hotjar, Clarity, Meta Pixel) cost several seconds of
- * main-thread time and set third-party cookies. Start them on the first user
- * gesture, or after a long fallback delay (for visitors who only read), so they never compete with first paint / hero LCP.
- */
 const MARKETING_TAG_DELAY_MS = 15000;
-const GESTURES = ['scroll', 'pointerdown', 'keydown', 'touchstart', 'mousemove'];
+const GESTURES = [
+  'scroll',
+  'pointerdown',
+  'keydown',
+  'touchstart',
+  'mousemove',
+];
 
 function useMarketingTagsReady() {
   const [ready, setReady] = useState(false);
@@ -260,9 +207,9 @@ function MyApp({ Component, pageProps }) {
         {router.pathname !== '/landing-next' && router.pathname !== '/ivf' && (
           <FloatPhone />
         )}
-        {router.pathname !== '/landing-next' && router.pathname !== '/ivf' && (
+        {/* {router.pathname !== '/landing-next' && router.pathname !== '/ivf' && (
           <FloatRequestCallBack />
-        )}
+        )} */}
         {router.pathname === '/landing-next' && <SalesIQLandingNext />}
         {router.pathname !== '/landing-next' &&
           router.pathname !== '/ivf/treatment-cost' &&
