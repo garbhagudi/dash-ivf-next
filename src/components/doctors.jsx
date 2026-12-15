@@ -3165,7 +3165,7 @@ export const doctors = [
   },
   {
     name: 'Dr. Shalini Venkatappa',
-    qualification: 'MBBS, MD(OBG), DNB, MNAMS, FRM',
+    qualification: 'MBBS, MD - OBG (PGIMER), MRCOG (London, UK), DNB, MNAMS, FRM (RGUHS)',
     designation: 'Fertility Specialist',
     image: {
       url: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmrdgifnp0i3k07o9cyfzrg6h',
