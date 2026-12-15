@@ -494,80 +494,6 @@ export const doctors = [
       },
     },
   },
-  // {
-  //   name: 'Dr Priyanka Rani',
-  //   qualification: 'MBBS, DNB, FRM',
-  //   designation: 'Senior Fertility Specialist & Cluster Clinician East',
-  //   image: {
-  //     url: 'https://ap-south-1.graphassets.com/A7M5IxnSTWGtcRy2NVnmfz/mSwDtFwRSqUnU4OKILAZ',
-  //   },
-  //   imageAlt: 'IVF Specialist in Bangalore - Dr Priyanka Rani',
-  //   bio: {
-  //     raw: {
-  //       children: [
-  //         {
-  //           type: 'class',
-  //           children: [
-  //             {
-  //               type: 'paragraph',
-  //               children: [
-  //                 {
-  //                   text: 'Dr Priyanka Rani is a fertility specialist with years of experience in gynaecology and obstetrics. She worked as a Senior Resident at St. John’s Medical College and holds a Rajiv Gandhi University of Health Sciences fellowship. She is well-versed in ART procedures like IVF, IUI, etc. Dr Priyanka is eager to commit herself to her patients, providing them much assurance, which puts them at ease during their treatment.  Her skills as a fertility specialist made her a valued member of the team at GarbhaGudi IVF Center. ',
-  //                 },
-  //               ],
-  //             },
-  //           ],
-  //           className: 'text-lg text-brandDark mt-3 font-qs',
-  //         },
-  //         {
-  //           type: 'paragraph',
-  //           children: [
-  //             {
-  //               text: '',
-  //             },
-  //           ],
-  //         },
-  //       ],
-  //     },
-  //   },
-  // },
-  // {
-  //   name: 'Dr. Anitha A Manoj',
-  //   qualification: 'MBBS, MS (OBG), FMAS, FRM',
-  //   designation: 'Senior Fertility Specialist & Cluster Clinician West',
-  //   image: {
-  //     url: 'https://ap-south-1.graphassets.com/A7M5IxnSTWGtcRy2NVnmfz/rYpX4eo0QGGXzwOSpTih',
-  //   },
-  //   imageAlt: 'IVF Doctor in Bangalore - Dr. Anitha A Manoj',
-  //   bio: {
-  //     raw: {
-  //       children: [
-  //         {
-  //           type: 'class',
-  //           children: [
-  //             {
-  //               type: 'paragraph',
-  //               children: [
-  //                 {
-  //                   text: 'Dr Anitha has over a decade of experience as a gynaecologist. She specializes in infertility and holds a fellowship in reproductive medicine from Rajiv Gandhi University of Health Sciences. She regularly keeps herself updated with current medical knowledge & practices. Dr Anitha’s prime motto is to ensure safe medical care for patients. She is one of the best fertility experts in Bangalore, and practices at GarbhaGudi IVF Centre, Bangalore. She is a member of FOGSI and the Indian Medical Association (IMA).',
-  //                 },
-  //               ],
-  //             },
-  //           ],
-  //           className: 'text-lg text-brandDark mt-3 font-qs',
-  //         },
-  //         {
-  //           type: 'paragraph',
-  //           children: [
-  //             {
-  //               text: '',
-  //             },
-  //           ],
-  //         },
-  //       ],
-  //     },
-  //   },
-  // },
   {
     name: 'Dr Aparna N',
     qualification: 'MBBS, DNB, M.Ch Reproductive Medicine and Surgery',
@@ -647,180 +573,14 @@ export const doctors = [
       },
     },
   },
-  // {
-  //   name: 'Dr. Vandana Ramanathan',
-  //   qualification: 'MBBS, DNB(OBG) FRM',
-  //   designation: 'Fertility Specialist',
-  //   image: {
-  //     url: 'https://ap-south-1.graphassets.com/A7M5IxnSTWGtcRy2NVnmfz/9yGb4ofxQ5OhrQrr7B7T',
-  //   },
-  //   imageAlt: 'Dr. Vandana Ramanathan',
-  //   bio: {
-  //     raw: {
-  //       children: [
-  //         {
-  //           type: 'class',
-  //           children: [
-  //             {
-  //               type: 'paragraph',
-  //               children: [
-  //                 {
-  //                   text: 'Meet Dr. Vandana, a dedicated Fertility Specialist committed to helping couples realize their dream of parenthood. Dr. Vandana obtained her MBBS from MIMER Medical College, followed by an MS (D.N.B) from K.G Hospital & Post Graduate Medical Institute, and a Fellowship in Reproductive Medicine from CRAFT Hospital & Research Centre.',
-  //                 },
-  //               ],
-  //             },
-  //           ],
-  //           className: 'text-lg text-brandDark my-4 ',
-  //         },
-  //         {
-  //           type: 'paragraph',
-  //           children: [
-  //             {
-  //               text: '',
-  //             },
-  //           ],
-  //         },
-  //         {
-  //           type: 'class',
-  //           children: [
-  //             {
-  //               type: 'paragraph',
-  //               children: [
-  //                 {
-  //                   text: 'With extensive experience spanning various prestigious institutions such as GarbhaGudi IVF Centre, Oasis Fertility Centre, and The Origin International Fertility Centre,Dr. Vandana has honed her skills in reproductive medicine. Her expertise includes conducting all ART procedures, follicular monitoring, transvaginal ultrasound, ultrasound-related interventions and endoscopic procedures related to infertility. ',
-  //                 },
-  //               ],
-  //             },
-  //           ],
-  //           className: 'text-lg text-brandDark my-4 ',
-  //         },
-  //         {
-  //           type: 'paragraph',
-  //           children: [
-  //             {
-  //               text: '',
-  //             },
-  //           ],
-  //         },
-  //         {
-  //           type: 'class',
-  //           children: [
-  //             {
-  //               type: 'paragraph',
-  //               children: [
-  //                 {
-  //                   text: "Dr. Vandana's passion for advancing fertility care is evident through her academic achievements, including a thesis on maternal age impact and presentations at prestigious conferences. She has also contributed to medical literature with upcoming publications.",
-  //                 },
-  //               ],
-  //             },
-  //           ],
-  //           className: 'text-lg text-brandDark my-4 ',
-  //         },
-  //         {
-  //           type: 'paragraph',
-  //           children: [
-  //             {
-  //               text: '',
-  //             },
-  //           ],
-  //         },
-  //         {
-  //           type: 'class',
-  //           children: [
-  //             {
-  //               type: 'paragraph',
-  //               children: [
-  //                 {
-  //                   text: 'Committed to continuous learning, Dr. Vandana actively participates in workshops and conferences, staying updated with the latest advancements in her field. With her compassionate approach and wealth of experience, Dr. Vandana strives to guide her patients through their fertility journey with empathy and expertise.',
-  //                 },
-  //               ],
-  //             },
-  //           ],
-  //           className: 'text-lg text-brandDark my-4 ',
-  //         },
-  //       ],
-  //     },
-  //   },
-  // },
-  // {
-  //   name: 'Dr Nikitha Murthy B.S',
-  //   qualification: 'MBBS, MS(OBG), DNB(OBG), FRM',
-  //   designation: 'Fertility Specialist',
-  //   image: {
-  //     url: 'https://ap-south-1.graphassets.com/A7M5IxnSTWGtcRy2NVnmfz/WtLzker2RNGGcyFmEOVE',
-  //   },
-  //   imageAlt: 'IVF Specialist in Bangalore - Dr Nikitha Murthy',
-  //   bio: {
-  //     raw: {
-  //       children: [
-  //         {
-  //           type: 'class',
-  //           children: [
-  //             {
-  //               type: 'paragraph',
-  //               children: [
-  //                 {
-  //                   text: 'Meet Dr Nikitha Murthy, an experienced Infertility Specialist with a passion for helping couples achieve their dream of having a family. Dr Murthy completed her MBBS from Bangalore Medical College and Research Institute, Bangalore in 2014. She then pursued her post-graduation in Obstetrics and Gynecology from JJMMC, Davanagere, and obtained her DNB in 2018.',
-  //                 },
-  //               ],
-  //             },
-  //           ],
-  //           className: ' py-3 text-lg text-brandDark',
-  //         },
-  //         {
-  //           type: 'class',
-  //           children: [
-  //             {
-  //               type: 'paragraph',
-  //               children: [
-  //                 {
-  //                   text: 'After completing her residency at Moolchand Hospital, New Delhi, she worked as a Registrar at Fortis La Femme, Richmond Road & Apollo Hospitals Sheshadripuram from 2019 to 2020. In 2019, Dr Murthy also completed a Fellowship in Reproductive Medicine from Milann Fertility Centre, Bangalore.',
-  //                 },
-  //               ],
-  //             },
-  //           ],
-  //           className: ' py-3 text-lg text-brandDark',
-  //         },
-  //         {
-  //           type: 'class',
-  //           children: [
-  //             {
-  //               type: 'paragraph',
-  //               children: [
-  //                 {
-  //                   text: "Dr Murthy's passion for helping couples struggling with infertility led her to become the Chief Consultant at Caree fertility centre from 2020 to 2021. She is now a Fertility Specialist at GarbhaGudi IVF Centre, New BEL Road, where she continues to provide personalized care to her patients. Dr Murthy's areas of expertise include assisted reproductive technologies, preconception counselling, and management of complex fertility issues.",
-  //                 },
-  //               ],
-  //             },
-  //           ],
-  //           className: ' py-3 text-lg text-brandDark',
-  //         },
-  //         {
-  //           type: 'class',
-  //           children: [
-  //             {
-  //               type: 'paragraph',
-  //               children: [
-  //                 {
-  //                   text: 'With her vast knowledge and experience, Dr Nikitha Murthy is dedicated to helping her patients navigate the complex world of infertility and achieve their dream of having a family.',
-  //                 },
-  //               ],
-  //             },
-  //           ],
-  //           className: ' py-3 text-lg text-brandDark',
-  //         },
-  //       ],
-  //     },
-  //   },
-  // },
   {
-    name: 'Dr. Varsha Patil',
-    qualification: 'MBBS, DGO, DNB(OBG), FRM',
-    designation: 'Fertility Specialist',
+    name: 'Dr. Chinmayie R',
+    qualification: 'MBBS, MS(OBG), FRM, FSRM',
+    designation: 'Senior Fertility Specialist & Cluster Clinician (East)',
     image: {
-      url: 'https://ap-south-1.graphassets.com/A7M5IxnSTWGtcRy2NVnmfz/ydCageIWRRSZMJM1MR6A',
+      url: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmx8ux33206wn06o8oowj6a76',
     },
-    imageAlt: null,
+    imageAlt: 'Dr. Chinmayie R',
     bio: {
       raw: {
         children: [
@@ -831,12 +591,30 @@ export const doctors = [
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Dr Varsha Patil is a highly skilled Fertility Specialist, dedicated to providing the best treatment for her patients. She received her MBBS degree from M.R. Medical College, Gulbarga and completed her DGO from Mysore Medical College and Research Institute, Mysore. Dr Varsha Patil also completed her DNB(OBG) through the National Board of Examinations from Bangalore Baptist hospital, Bangalore.',
+                    text: 'Dr. Chinmayie is a dedicated and skilled senior fertility specialist at GarbhaGudi IVF Centre, Electronic City, Bangalore. After graduating with an MBBS, she earned her MS in OBG, followed by an RGUHS fellowship in Reproductive Medicine and an FSRM from the International Association of Stem Cell and Regenerative Medicine. With more than a decade of experience in OBG and reproductive medicine, Dr. Chinmayie is committed to helping patients achieve their dream of parenthood through compassionate care and a personalized approach to fertility issues. ',
                   },
                 ],
               },
             ],
-            className: 'text-base text-brandDark mt-3 font-qs',
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Education & Credentials',
+                  },
+                  {
+                    text: ' ',
+                  },
+                ],
+              },
+            ],
+            className: 'text-xl text-brandDark font-semibold font-heding my-4',
           },
           {
             type: 'class',
@@ -845,12 +623,51 @@ export const doctors = [
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Her desire to specialize further in infertility led her to complete her Fellowship in Reproductive Medicine from the International Institute for training and research in reproductive health (IIRRH) - Milann, Bangalore. She further honed her skills by completing Ultrasound Training at Karthik Ultrasound Scan Centre under the tutelage of Dr Chaithra Ganesh. She also completed a 6-month ICOG certification from FOGSI in Reproductive Medicine.',
+                    text: 'Medical Degree -MBBS - K S Hegde Medical Academy, Mangalore ',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: "MS (OBG) – St. John's Medical College Hospital, Bangalore - Secured first class",
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Fellow in reproductive medicine - RGUHS at Dr. Patil’s fertility and endoscopy clinic',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Fellowship  in stem cell and regenerative medicine – International Association of Stem Cell and Regenerative Medicine ',
                   },
                 ],
               },
             ],
-            className: 'text-base text-brandDark mt-3 font-qs',
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Experience',
+                  },
+                ],
+              },
+            ],
+            className: 'text-xl text-brandDark font-semibold font-heding my-4',
           },
           {
             type: 'class',
@@ -859,18 +676,437 @@ export const doctors = [
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Dr Varsha Patil is known for her patience, knowledge, and hard work. She believes in a scientific approach to fertility treatment in an ethical manner. She is well-versed in various ART procedures like IVF, IUI, etc. and provides counselling to her patients with dedication. Her goal is to ensure that every patient receives personalized care and treatment that is tailored to their individual needs. Dr Varsha Patil is a skilled professional committed to helping her patients achieve their dream of having a child.',
+                    text: 'Senior resident: Vydehi Medical College ',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Senior resident: Beams Hospital, Koramangala',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Associate consultant: Dr. Patil’s fertility and endoscopy clinic ',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Senior consultant at  Garbhagudi IVF Centre from June 2019 to December 2023',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Asst. Medical Director at Garbhagudi Institute of Reproductive Health and Research (GGIRHR)',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Senior fertility consultant at  Cloudnine Hospital, Sarjapur Road, Bangalore   ',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Senior Consultant – Oasis fertility – HSR layout',
                   },
                 ],
               },
             ],
-            className: 'text-base text-brandDark mt-3 font-qs',
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Expertise',
+                  },
+                ],
+              },
+            ],
+            className: 'text-xl text-brandDark font-semibold font-heding my-4',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Apart from being well-versed in obstetric care, Dr. Chinmayie has expertise in Assisted Reproductive Technologies (ART), including Intra-Uterine Insemination (IUI), In vitro fertilization (IVF), and fertility preservation.',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Key Features of Treatment',
+                  },
+                ],
+              },
+            ],
+            className: 'text-xl text-brandDark font-semibold font-heding my-4',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Personalized fertility care designed for each patient’s unique journey\nA dedicated approach that prioritizes patient well-being\nSpecialized skills in advanced laparoscopy and hysteroscopy\nExtensive expertise in cutting-edge fertility treatments',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Memberships',
+                  },
+                ],
+              },
+            ],
+            className: 'text-xl text-brandDark font-semibold font-heding my-4',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'ISAR ',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Conferences attended / CME',
+                  },
+                ],
+              },
+            ],
+            className: 'text-xl text-brandDark font-semibold font-heding my-4',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: '1)   FOGSI World Congress – 2012:  Participated in ',
+                  },
+                  {
+                    bold: true,
+                    text: 'a quiz competition',
+                  },
+                  {
+                    text: ' and secured 3',
+                  },
+                  {
+                    text: 'rd',
+                    superscript: true,
+                  },
+                  {
+                    text: ' place',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: '2)     Gyanawarsha – 2013',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: '3)     AICOG -2015',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: '4)     KISAR - 2017',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: '5)     PCOS -2017',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: '6)     ISAR -2018',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: '7)     BSOG PG training programme – 2014',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: '8)     FOCUS PG training programme – 2014',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: "9)     PG teaching programme (e-learning) – St. John's Medical College Hospital – 2014",
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: '10)  BSOG workshop on NST – 2013',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: '11)  SOUTH ISAR 2024 – Faculty',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Posters and papers',
+                    underline: true,
+                  },
+                ],
+              },
+            ],
+            className: 'text-xl text-brandDark font-semibold font-heding my-4',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Publication',
+                  },
+                  {
+                    text: ': The journal of obstetrics and Gynecology of India, March 2015',
+                  },
+                ],
+              },
+              {
+                type: 'bulleted-list',
+                children: [
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            type: 'paragraph',
+                            children: [
+                              {
+                                text: 'Implementation of WHO near-miss approach for maternal health at a tertiary care \thospital: An audit',
+                              },
+                            ],
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            type: 'paragraph',
+                            children: [
+                              {
+                                text: 'Shilpa Venkatesh, ',
+                              },
+                              {
+                                bold: true,
+                                text: 'Chinmayie',
+                              },
+                              {
+                                text: ', Vani Ramkmar, C.N. Sheela, Annamma Thoma',
+                              },
+                            ],
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Poster: ',
+                  },
+                  {
+                    text: '   FOGSI World Congress 2012: on WHO near miss audit',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Poster:  ',
+                  },
+                  {
+                    text: 'Gynanawarsha 2013: on Condyloma accuminata – A case report',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Poster: ',
+                  },
+                  {
+                    text: 'KISAR 2017: The value of progesterone-to-estradiol ratio in predicting IVF/ICSI outcome',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Poster: ',
+                  },
+                  {
+                    text: 'PCOS 2017: The value of AMH in predicting response to gonadotropins in PCOS women',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Paper presentation :',
+                  },
+                  {
+                    text: ' AICOG 2015: On ultrasonographic parameters  in predicting  early  \tmiscarriage',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Paper presentation: ',
+                  },
+                  {
+                    text: 'ISAR 2018: on the effect of estradiol and progesterone levels with respect to no. of follicles and oocytes on the outcome of IVF / ICSI',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'paragraph',
+            children: [
+              {
+                text: '',
+              },
+            ],
           },
         ],
       },
     },
   },
-
   {
     name: 'Dr Deepthi Venkatesh',
     qualification: 'MBBS, MS(OBG), FRM',
@@ -1457,162 +1693,6 @@ export const doctors = [
     },
   },
   {
-    name: 'Dr Shweta Ashok Harnal',
-    qualification: 'MBBS, MS, FRM',
-    designation: 'Fertility Specialist',
-    image: {
-      url: 'https://ap-south-1.graphassets.com/A7M5IxnSTWGtcRy2NVnmfz/gr247akQxiCngsWKXygR',
-    },
-    imageAlt: null,
-    bio: {
-      raw: {
-        children: [
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: "Dr. Shweta Ashok Harnal is a highly skilled fertility specialist with a background in obstetrics and gynecology. She completed her MBBS from Shri B M Patil Medical College, Bijapur in 2012, and furthered her education with an MS in Obstetrics and Gynecology from Assam Medical College & Hospital, Assam in 2018. Dr Shweta's expertise was enriched through a Fellowship in Reproductive Medicine at GarbhaGudi Institute of Reproductive Medicine & Research Private Limited in 2024. With five years of practical experience, she is dedicated to helping couples navigate the complexities of infertility.",
-                  },
-                ],
-              },
-            ],
-            className: 'text-base text-brandDark mt-3 font-qs',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: "Specializing in assisted reproductive technologies (ART), including Intra-Uterine Insemination (IUI) and In-Vitro Fertilization (IVF), as well as possessing expertise in advanced laparoscopy and Hysterolaparoscopy. Dr. Shweta provides personalized care tailored to each patient's needs. Her compassionate approach and commitment to patient well-being have earned her praise from those under her care. Dr. Shweta remains at the forefront of her field, continuously updating her knowledge and skills to provide the highest level of expertise to her patients.",
-                  },
-                ],
-              },
-            ],
-            className: 'text-base text-brandDark mt-3 font-qs',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Driven by a passion for helping couples achieve their dream of parenthood, Dr. Shweta Ashok Harnal stands as a trusted fertility specialist, offering compassionate care and personalized treatment plans. With her extensive education, specialized training, and dedication to ongoing learning, she strives to provide the best possible outcomes for her patients on their journey toward parenthood. ',
-                  },
-                ],
-              },
-            ],
-            className: 'text-base text-brandDark mt-3 font-qs',
-          },
-        ],
-      },
-    },
-  },
-  {
-    name: 'Dr. Sahana K',
-    qualification: 'MBBS, MS (OBG), DNB (OBG), FRM',
-    designation: 'Fertility Specialist',
-    image: {
-      url: 'https://ap-south-1.graphassets.com/A7M5IxnSTWGtcRy2NVnmfz/sbq78oflRTqsc65HoRic',
-    },
-    imageAlt: null,
-    bio: {
-      raw: {
-        children: [
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'At GarbhaGudi IVF Centre, we are proud to have Dr. Sahana K as part of our expert team. Dr. Sahana brings a wealth of experience and deep expertise in obstetrics, gynecology, and reproductive medicine. Her compassionate approach and commitment to helping couples achieve their dreams of parenthood make her a valuable asset to our organization.',
-                  },
-                ],
-              },
-            ],
-            className: 'text-base text-brandDark mt-3 font-qs',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Dr. Sahana K’s journey in the field of medicine is marked by her academic brilliance and professional dedication. She began her medical education with an MBBS from Rajiv Gandhi University of Health Sciences, Davanagere, India, completed between 2009 and 2014. She further specialized in obstetrics and gynecology, earning her MS (OBG) from Dr. V.M. Government Medical College, Solapur, India, from 2016 to 2019. Dr. Sahana then achieved a DNB (OBG) from the National Board of Examination, New Delhi, India, in November 2020. Her advanced training was further enhanced by a Fellowship in Reproductive Medicine at the prestigious Gunasheela Surgical & Maternity Hospital, Bengaluru, India.',
-                  },
-                ],
-              },
-            ],
-            className: 'text-base text-brandDark mt-3 font-qs',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Professionally, Dr. Sahana has gained extensive experience in both national and international healthcare settings. She served as a Senior Resident at Dr. V.M. Government Medical College, Solapur, from June 2019 to October 2020, where she honed her skills in obstetrics and gynecology. Later, she worked as a Registrar at Kangaroo Care Hospital, Bengaluru, from February 2022 to June 2022. Most recently, she broadened her expertise as an OBGY Specialist at Better Life Clinic, Dubai, from September 2023 to October 2024.',
-                  },
-                ],
-              },
-            ],
-            className: 'text-base text-brandDark mt-3 font-qs',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Dr. Sahana’s diverse academic and professional background equips her with the knowledge and skills to address even the most complex fertility challenges. Her patient-centric approach and dedication to reproductive health make her a valued member of the GarbhaGudi IVF Centre team. Her goal is to provide not just medical solutions but emotional support, ensuring a seamless and comfortable experience for her patients.',
-                  },
-                ],
-              },
-            ],
-            className: 'text-base text-brandDark mt-3 font-qs',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'With a combination of academic brilliance, global experience, and a compassionate touch, Dr. Sahana is dedicated to turning hope into reality for couples struggling with infertility. Whether it’s advanced IVF procedures, hormonal treatments, or fertility counseling, Dr. Sahana ensures that her patients receive the highest standard of care.',
-                  },
-                ],
-              },
-            ],
-            className: 'text-base text-brandDark mt-3 font-qs',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Reach out to us to schedule a consultation with Dr. Sahana and take the first step toward making your dreams come true.',
-                  },
-                ],
-              },
-            ],
-            className: 'text-base text-brandDark mt-3 font-qs',
-          },
-        ],
-      },
-    },
-  },
-  {
     name: 'Dr. Poornima M S',
     qualification: 'MBBS, MS (OBG), FRM, FMAS',
     designation: 'Fertility Specialist',
@@ -2067,13 +2147,13 @@ export const doctors = [
     },
   },
   {
-    name: 'Dr. P. V. Vasavi Devi',
-    qualification: 'MBBS, DGO, FRM, FMAS',
+    name: 'Dr. Sahana Natarajan',
+    qualification: 'MBBS, MS (OBG), FRM',
     designation: 'Fertility Specialist',
     image: {
-      url: 'https://ap-south-1.graphassets.com/A7M5IxnSTWGtcRy2NVnmfz/cmdycqzy60qj607pextxqewbq',
+      url: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmx2uteughqlb06pot7ep1a13',
     },
-    imageAlt: 'Dr. P. V. Vasavi Devi',
+    imageAlt: 'Dr. Sahana Natarajan',
     bio: {
       raw: {
         children: [
@@ -2084,12 +2164,12 @@ export const doctors = [
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Dr. Vasavi (Gold Medalist) is an award-winning, experienced Obstetrician and Gynaecologist with over six years of dedicated practice in managing a broad spectrum of obstetric and gynaecological cases, including infertility treatment. She is highly skilled in surgical procedures, antenatal care, and various infertility management protocols. Known for her excellent communication skills and strong technical expertise, she thrives in collaborative, team-oriented settings.',
+                    text: 'Dr. Sahana is a reproductive medicine specialist with postgraduate training in Obstetrics and Gynaecology, and she will complete her Fellowship in Reproductive Medicine (FRM) at Rajiv Gandhi University of Health Sciences (RGUHS), Karnataka, in February 2027.  Her clinical interests include infertility evaluation, reproductive medicine, ART, and reproductive immunology. She is committed to providing evidence-based, individualised fertility care and assessment of patients with previous implantation failure and miscarriage.',
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
+            className: 'text-lg text-brandDark my-2 font-content',
           },
           {
             type: 'class',
@@ -2099,12 +2179,194 @@ export const doctors = [
                 children: [
                   {
                     bold: true,
-                    text: 'Education Credentials:',
+                    text: 'Education Credentials',
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'bulleted-list',
+                children: [
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'MBBS – K.A.P. Viswanatham Government Medical College, Thiruchirapalli, Tamil Nadu.',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'MS (Obstetrics & Gynaecology) – Sidhartha Medical College and Hospital, Tumkuru',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Fellowship in Reproductive Medicine (FRM) – RGUHS, Karnataka',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Areas of Expertise',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'bulleted-list',
+                children: [
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Infertility evaluation and management',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Ovarian stimulation, IVF/ICSI and embryo transfer concepts',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Endometrial assessment and reproductive immunology concepts',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Interpretation of fertility investigations and ovarian reserve assessment',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Fertility counselling, patient education and clinical documentation',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Obstetric and gynaecology care, including high-risk pregnancy management',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Assessment principles for recurrent implantation failure (RIF) and recurrent pregnancy loss (RPL)',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Approach to IVF Treatment',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
           },
           {
             type: 'class',
@@ -2113,12 +2375,253 @@ export const doctors = [
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Fellowship in Gynaecologic Endoscopy, 2025',
+                    text: "Dr. Sahana believes that every couple's fertility journey is unique and deserves an individualised approach. She emphasises a comprehensive assessment of both partners before formulating a treatment plan, taking into consideration their medical history, reproductive goals and individual fertility factors.",
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'She gives considerable importance to patient counselling, ensuring that couples understand their diagnosis, available treatment options, expected outcomes, and limitations.',
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Paper Presentations',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'numbered-list',
+                children: [
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Role of first trimester HbA1c values in detection of early gestational diabetes at 10-12 weeks – A prospective Study.',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Endometrial immune profiling and its outcomes in patients with previous implantation failure and miscarriage – A retrospective study.',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Conferences and academic Recognition',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'bulleted-list',
+                children: [
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Immune Code 2.0',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'The Reproductive Vision 2026 – GARV',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Mullerian duct anomaly presenting as primary amenorrhoea complicated with hematocolpus – Bijapur state conference – KSOGA – 2',
+                          },
+                          {
+                            text: 'nd',
+                            superscript: true,
+                          },
+                          {
+                            text: ' Prize',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Role of first trimester HbA1c values in detection of early gestational diabetes at 10-12 weeks – IMA Conference, SSMC, Tumkuru – 2',
+                          },
+                          {
+                            text: 'nd',
+                            superscript: true,
+                          },
+                          {
+                            text: ' Prize',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Research Publications',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'numbered-list',
+                children: [
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Cystic surprise – A rare case of para-ovarian cyst in post-hysterectomised women adherent to the anterior abdominal wall. Paripex Indian Journal of Research.',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Thyroid dysfunction in PCOS and non-PCOS women – A tertiary care cross-sectional study – Journal of Cardiovascular Disease Research.',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
+          },
+          {
+            type: 'paragraph',
+            children: [
+              {
+                text: '',
+              },
+            ],
+          },
+        ],
+      },
+    },
+  },
+  {
+    name: 'Dr. Varsha Patil',
+    qualification: 'MBBS, DGO, DNB(OBG), FRM',
+    designation: 'Fertility Specialist',
+    image: {
+      url: 'https://ap-south-1.graphassets.com/A7M5IxnSTWGtcRy2NVnmfz/ydCageIWRRSZMJM1MR6A',
+    },
+    imageAlt: null,
+    bio: {
+      raw: {
+        children: [
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Dr Varsha Patil is a highly skilled Fertility Specialist, dedicated to providing the best treatment for her patients. She received her MBBS degree from M.R. Medical College, Gulbarga and completed her DGO from Mysore Medical College and Research Institute, Mysore. Dr Varsha Patil also completed her DNB(OBG) through the National Board of Examinations from Bangalore Baptist hospital, Bangalore.',
+                  },
+                ],
+              },
+            ],
+            className: 'text-base text-brandDark mt-3 font-qs',
           },
           {
             type: 'class',
@@ -2127,12 +2630,12 @@ export const doctors = [
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Fellowship in Reproductive Medicine, Milann Fertility Centre, Bengaluru - A unit of BACC Healthcare Pvt Ltd, 2024',
+                    text: 'Her desire to specialize further in infertility led her to complete her Fellowship in Reproductive Medicine from the International Institute for training and research in reproductive health (IIRRH) - Milann, Bangalore. She further honed her skills by completing Ultrasound Training at Karthik Ultrasound Scan Centre under the tutelage of Dr Chaithra Ganesh. She also completed a 6-month ICOG certification from FOGSI in Reproductive Medicine.',
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
+            className: 'text-base text-brandDark mt-3 font-qs',
           },
           {
             type: 'class',
@@ -2141,12 +2644,41 @@ export const doctors = [
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'DGO - Diploma in Obstetrics and Gynaecology, Sri Venkateshwara Medical College, 2018',
+                    text: 'Dr Varsha Patil is known for her patience, knowledge, and hard work. She believes in a scientific approach to fertility treatment in an ethical manner. She is well-versed in various ART procedures like IVF, IUI, etc. and provides counselling to her patients with dedication. Her goal is to ensure that every patient receives personalized care and treatment that is tailored to their individual needs. Dr Varsha Patil is a skilled professional committed to helping her patients achieve their dream of having a child.',
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
+            className: 'text-base text-brandDark mt-3 font-qs',
+          },
+        ],
+      },
+    },
+  },
+  {
+    name: 'Dr Shweta Ashok Harnal',
+    qualification: 'MBBS, MS, FRM',
+    designation: 'Fertility Specialist',
+    image: {
+      url: 'https://ap-south-1.graphassets.com/A7M5IxnSTWGtcRy2NVnmfz/gr247akQxiCngsWKXygR',
+    },
+    imageAlt: null,
+    bio: {
+      raw: {
+        children: [
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: "Dr. Shweta Ashok Harnal is a highly skilled fertility specialist with a background in obstetrics and gynecology. She completed her MBBS from Shri B M Patil Medical College, Bijapur in 2012, and furthered her education with an MS in Obstetrics and Gynecology from Assam Medical College & Hospital, Assam in 2018. Dr Shweta's expertise was enriched through a Fellowship in Reproductive Medicine at GarbhaGudi Institute of Reproductive Medicine & Research Private Limited in 2024. With five years of practical experience, she is dedicated to helping couples navigate the complexities of infertility.",
+                  },
+                ],
+              },
+            ],
+            className: 'text-base text-brandDark mt-3 font-qs',
           },
           {
             type: 'class',
@@ -2155,58 +2687,116 @@ export const doctors = [
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'MBBS - Sri Venkateswara Medical College, Tirupati, Andhra Pradesh, 2014',
+                    text: "Specializing in assisted reproductive technologies (ART), including Intra-Uterine Insemination (IUI) and In-Vitro Fertilization (IVF), as well as possessing expertise in advanced laparoscopy and Hysterolaparoscopy. Dr. Shweta provides personalized care tailored to each patient's needs. Her compassionate approach and commitment to patient well-being have earned her praise from those under her care. Dr. Shweta remains at the forefront of her field, continuously updating her knowledge and skills to provide the highest level of expertise to her patients.",
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
+            className: 'text-base text-brandDark mt-3 font-qs',
           },
           {
             type: 'class',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Driven by a passion for helping couples achieve their dream of parenthood, Dr. Shweta Ashok Harnal stands as a trusted fertility specialist, offering compassionate care and personalized treatment plans. With her extensive education, specialized training, and dedication to ongoing learning, she strives to provide the best possible outcomes for her patients on their journey toward parenthood. ',
+                  },
+                ],
+              },
+            ],
+            className: 'text-base text-brandDark mt-3 font-qs',
+          },
+        ],
+      },
+    },
+  },
+  {
+    name: 'Dr. Aishwarya Musunuru',
+    qualification: 'MBBS, MS (OBG), FRM',
+    designation: 'Fertility Specialist',
+    image: {
+      url: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmsealtx81w0f07pd5nh9spu6',
+    },
+    imageAlt: 'IVF Specialist in Bangalore - Dr. Aishwarya Musunuru',
+    bio: {
+      raw: {
+        children: [
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Dr. Aishwarya is a dedicated Obstetrician and Gynaecologist with focused expertise in reproductive medicine and infertility management. Known for an empathetic attitude towards patients and colleagues, she combines strong clinical acumen with a passion for evidence-based practice, assisted reproductive technologies (ART), and reproductive endocrinology. With an exceptional hunger for learning and a keen interest in surgical interventions, she is deeply committed to guideline-driven care and emerging fertility therapies.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
                 type: 'paragraph',
                 children: [
                   {
                     bold: true,
-                    text: 'Awards & Recognition:',
+                    text: 'Education & Credentials:',
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
           },
           {
             type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Gold Medalist in Anatomy and Surgery ',
+                    text: 'MBBS – Dr. Pinnamaneni Siddhartha Institute of Medical Sciences and Research Foundation – Gold Medalist in Gynaecology',
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
           },
           {
             type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Awarded Best Outgoing Student ',
+                    text: 'MS (OBG) – Dr. Pinnamaneni Siddhartha Institute of Medical Sciences and Research Foundation',
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
           },
           {
             type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'FRM – GarbhaGudi IVF Centre',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
                 type: 'paragraph',
@@ -2218,256 +2808,138 @@ export const doctors = [
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
           },
           {
             type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Infertility counselling',
+                    text: 'Consultant in Reproductive Medicine – Dr. Kamini Rao Hospitals, Bangalore',
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
           },
           {
             type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Intrauterine Insemination (IUI)',
+                    text: 'Fellow – GarbhaGudi IVF Centre',
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
           },
           {
             type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'In Vitro Fertilization (IVF)',
+                    text: 'Senior Resident – Old Government General Hospital, Vijayawada, AP',
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
           },
           {
             type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Embryo transfer',
+                    text: 'Pandemic Response & General COVID Ward Duties – Department of OBG at Old GGH & Pinnamaneni Siddhartha Institute',
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
           },
           {
             type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Male infertility management',
+                    bold: true,
+                    text: 'Certifications:',
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
           },
           {
             type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Laparoscopic tubectomy ',
+                    text: 'MRCOG (Royal College of Obstetricians & Gynaecologists) – Completed Part 1 and Part 2',
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
           },
           {
             type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Laparoscopic hysterectomy ',
+                    bold: true,
+                    text: 'Awards & Recognition:',
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
           },
           {
             type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Laparoscopic cystectomy',
+                    text: 'Gold Medal in Gynaecology during MBBS',
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
           },
           {
             type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Diagnostic and surgical management of abortions ',
+                    text: 'Best Case Report Award at South ISAR (August 2025) for Targeted Hormonal Therapy according to Aphrodite Criteria in Male Infertility',
                   },
                 ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Normal and induced deliveries ',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Performing tubectomies and hysterectomies ',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'IUCD insertion and antenatal scans ',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Performing D&C and PAP smears ',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Management of gynaecological problems ',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Laparoscopic ectopic pregnancy management ',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Infertility management ',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Cesarean deliveries ',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'paragraph',
-            children: [
-              {
-                text: '',
               },
             ],
           },
           {
             type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
                 type: 'paragraph',
@@ -2479,7 +2951,1296 @@ export const doctors = [
                 ],
               },
             ],
+          },
+          {
+            type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Dr. Aishwarya believes in a highly analytical, evidence-based, and personalized approach to fertility care. Rather than a one-size-fits-all protocol, she uses emerging therapies and precise reproductive endocrinology metrics to optimize follicular response and oocyte quality. Guided by international guidelines, her practice emphasizes patient empathy, clear communication, and absolute safety at every step of the assisted reproductive journey.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Key Features of Treatment:',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Guideline-Driven Protocols: Strict adherence to evidence-based international standards in ART and reproductive endocrinology.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Data-Optimized Triggers: Utilizing advanced parameters—such as post-trigger serum progesterone levels—to maximize the Follicle-to-Oocyte Index (FOI) and mature oocyte yield.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Comprehensive Male & Female Infertility Care: Deep integration of targeted therapies, including specialized criteria for male factor infertility management.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Advanced Surgical Interventions: A keen focus on reproductive surgeries to optimize the uterine environment before embryo transfer.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Research Contributions:',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Fellowship Thesis: Evaluated the association of post-trigger serum Progesterone levels with the Follicle-to-Oocyte Index and Oocyte Maturation Rate in women undergoing ICSI cycles.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Post-Graduation Thesis: Comparative study of combination and concurrent methods of Foley bulb and vaginal Misoprostol versus vaginal Misoprostol alone for cervical ripening and labour induction.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Presentations:',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Male Infertility Excellence: Successfully presented award-winning case work on managing complex male infertility using targeted hormonal therapy according to Aphrodite Criteria (South ISAR, 2025).',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Oocyte Optimization: Presented research on correlating post-trigger serum progesterone levels with the specific number of mature oocytes retrieved in complex ICSI cycles (ISAR Ahmedabad, 2026).',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'High-Risk / Unusual Presentations: Managed and documented highly complex cases, including a rare presentation of tuberculosis in pregnancy (Yuva-FOGSI, 2021) and advanced Stage 4 Ovarian malignancy presenting as a Sister Mary Joseph nodule (State Conference, 2019).',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Published Peer-Reviewed Research: Published clinical studies on post-catheterization bacteriuria in OBG surgeries and comparative perinatal outcomes following corticosteroid courses in elective caesarean deliveries.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'paragraph',
+            children: [
+              {
+                text: '',
+              },
+            ],
+          },
+        ],
+      },
+    },
+  },
+  {
+    name: 'Dr. Shalini Venkatappa',
+    qualification: 'MBBS, MD(OBG), DNB, MNAMS, FRM',
+    designation: 'Fertility Specialist',
+    image: {
+      url: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmrdgifnp0i3k07o9cyfzrg6h',
+    },
+    imageAlt: 'Dr. Shalini Venkatappa',
+    bio: {
+      raw: {
+        children: [
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Dr. Shalini Venkatappa is an ambitious and dedicated Fertility Specialist at GarbhaGudi IVF Centre, Kalyan Nagar, with a strong commitment to excellence in patient care, diagnosis, and treatment across Obstetrics, Gynaecology, and Reproductive Medicine. A proud graduate from PGIMER Chandigarh, one of India’s premier apex institutes, she brings a solid foundation in advanced clinical expertise and a deep passion for women’s health. She is highly regarded for her exceptional communication skills, superior work ethic, and deeply compassionate, patient-centric approach to reproductive healthcare. She has participated in numerous fertility workshops and conferences.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Education & Credentials:',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'MBBS – Kempe Gowda Institute of Medical Sciences (KIMS), Bengaluru, 2016',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'M.D. in Obstetrics & Gynaecology – Post Graduate Institute of Medical Education and Research (PGIMER), Chandigarh, 2021',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'DNB in Obstetrics & Gynaecology – National Board of Examinations in Medical Sciences',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Fellowship in Reproductive Medicine – Rajiv Gandhi University of Health Sciences (RGUHS), 2026, Milann Fertility and Birthing Centre, Bengaluru',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Clinical Attachment in Reproductive Medicine – St Mary’s Hospital, Manchester University, NHS, Manchester',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Experience & Expertise:',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Senior Resident (Reproductive Medicine) – Jindal IVF and Sant Memorial Nursing Home, Chandigarh (11/2023 – 08/2024)',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Senior Resident (Obstetrics & Gynaecology) – Government Medical College and Hospital (GMCH-32), Chandigarh (06/2022 – 11/2023)',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Registrar – Cloudnine Hospital, Bengaluru (11/2021 – 04/2022)',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Junior Resident – PGIMER, Chandigarh (01/2018 – 06/2021)',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Core Expertise & Skills:',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Reproductive Medicine & IVF: Ovulation induction, controlled ovarian stimulation, luteal phase support, endometrial preparation, third-party reproduction, and fertility preservation.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Advanced Procedures: Hands-on experience in oocyte retrieval, embryo transfer, and Intrauterine Insemination (IUI).',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Ultrasound Applications: Follicular monitoring, Doppler studies, saline infusion sonography, and early pregnancy scans.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'High-Risk Obstetrics: Performed over 300 independent Cesarean sections (Placenta previa, ruptured uterus, eclampsia) and provided comprehensive management of IVF-conceived pregnancies.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Gynaecological Surgery: Performed laparoscopic/hysteroscopic surgeries (endometriosis, myomectomy, septal resection, adhesiolysis).',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Certifications:',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'MRCOG Part 2 – Royal College of Obstetricians and Gynaecologists, UK (2025)',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'MRCOG Part 1 – Royal College of Obstetricians and Gynaecologists, UK (2022)',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'ISUOG Basic Ultrasound Online Training Certification (2025)',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Memberships:',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Member of the National Academy of Medical Sciences (MNAMS)',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Member of the Indian Fertility Society (IFS)',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Approach to IVF Treatment:',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Dr. Shalini believes in an evidence-based, highly individualized approach to fertility care. Drawing from her comprehensive training in both the NHS clinical pathways (UK) and India’s premier medical institutes, she emphasizes absolute technical precision during delicate procedures like embryo transfers and egg retrievals. She couples this clinical exactness with a deeply compassionate communication style, ensuring patients are thoroughly educated and emotionally supported throughout their IVF journey. Her focus remains heavily tied to individualized patient management and optimization—ensuring safety and maximizing success rates.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Key Features of Treatment:',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Comprehensive Ultrasound Monitoring: Utilizing advanced Doppler and saline infusion scans to meticulously time cycles.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Evidence-Based Protocols: Tailored IVF stimulation and luteal support based on cutting-edge research.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Advanced Surgical Interventions: Pre-IVF optimization via fertility-enhancing laparoscopic and hysteroscopic surgeries.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Special/Difficult Fertility Cases Handled:',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Advanced Reproductive Strategies: Management of severe diminished ovarian reserve, recurrent implantation failure, recurrent pregnancy losses and third-party reproduction.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Complex Gynaecological Pathologies: Surgical and medical management of severe endometriosis, fibroid uterus, and intrauterine adhesions compromising fertility.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Critical Obstetric Crisis: Successfully managed life-threatening presentations such as ruptured ectopic pregnancies, peripartum cardiomyopathy, severe pre-eclampsia, and emergency uterine ruptures.',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Paper Presentations:',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Correlation of serum AMH with embryo ploidy in IVF cycle – Fertivision 2025, Delhi NCR',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'The scars you cannot see are the hardest to heal – East Zone Yuva FOGSI 2021',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Novel concept of ovarian preservation in premenopausal women with stage 1 endometrial cancer: a case report of a 35-year-old – North Zone Yuva FOGSI 2021, Chandigarh',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Ultraconservative, Fertility Sparing Treatment of Bilateral Borderline Ovarian Tumours: A Case Report of a 19-Year-Old – FOGSI PG Forum 2020',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'A rare case of maternal adrenal haemorrhage occurring in near-term gestation – AICOG 2020, Lucknow',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Publications:',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Evaluation of preoperative carbohydrate loading compared to preoperative fasting for enhanced recovery after elective gynaecological surgeries – International Journal of Reproduction, Contraception, Obstetrics and Gynaecology (11/2024)',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Never Let Failure Get Your Heart – A Case of Successfully Managed Peripartum Cardiomyopathy – J Gynecol (07/2023)',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            className: 'text-lg text-brandDark my-4 font-content',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'COVID-19 Vaccination in Pregnancy: International Recommendations at a Glimpse – Asian Research Journal of Gynaecology and Obstetrics (10/2021)',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'paragraph',
+            children: [
+              {
+                text: '',
+              },
+            ],
+          },
+        ],
+      },
+    },
+  },
+  {
+    name: 'Dr. Monisha Ravi',
+    qualification: 'MBBS, MS(OBG) & FNB-Reproductive Medicine',
+    designation: 'Fertility Specialist',
+    image: {
+      url: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmwx867zs6as806pfvvi1jzn3',
+    },
+    imageAlt: 'Dr. Monisha Ravi',
+    bio: {
+      raw: {
+        children: [
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Dr. Monisha Ravi is a reproductive medicine specialist with postgraduate training in Obstetrics and Gynaecology and a Fellowship of the National Board (FNB) in Reproductive Medicine from Milann Fertility and Birthing Centre, Bengaluru. Her clinical interests include infertility management, assisted reproductive technologies, fertility preservation, and reproductive ultrasonography. She is committed to providing evidence-based, individualised fertility care, with an emphasis on transparent counseling and compassionate patient management. She is also actively involved in medical education and clinical research.',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Education & Credentials',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'bulleted-list',
+                children: [
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            bold: true,
+                            text: 'MBBS –',
+                          },
+                          {
+                            text: ' Bangalore Medical College and Research Institute, Bengaluru (2018)',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            bold: true,
+                            text: 'MS (Obstetrics & Gynaecology) – ',
+                          },
+                          {
+                            text: 'Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi (2022)',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            bold: true,
+                            text: 'Fellowship of the National Board (FNB) in Reproductive Medicine ',
+                          },
+                          {
+                            text: '– Milann Academy, Bengaluru (2024–2026)',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Professional Experience',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'bulleted-list',
+                children: [
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Fellow – Reproductive Medicine, Milann Fertility and Birthing Centre, Bengaluru (June 2024 – August 2026)',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Junior Consultant – Reproductive Medicine, Bangalore Baptist Hospital, Bengaluru (March 2023 – August 2023)',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Areas of Expertise',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'bulleted-list',
+                children: [
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Comprehensive evaluation and management of male and female infertility',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Ovulation induction and intrauterine insemination (IUI)',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'IVF and ICSI, including controlled ovarian stimulation and individualised stimulation protocols, ultrasound-guided oocyte retrieval, fresh and frozen embryo transfer (FET)',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Fertility ultrasonography, including follicular monitoring, antral follicle count and endometrial assessment',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Advanced reproductive imaging: 3D gynaecological ultrasonography, saline infusion sonography (SIS) and hysterosalpingo-contrast sonography (HyCoSy)',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Diagnostic hysteroscopy and uterine cavity assessment',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Fertility preservation',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Special Clinical Interests',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'bulleted-list',
+                children: [
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Diminished ovarian reserve and poor ovarian response',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'PCOS and ovulatory disorders',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Endometriosis-associated infertility',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Male factor infertility, including cases requiring surgical sperm retrieval',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Recurrent implantation failure',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Recurrent pregnancy loss',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Preimplantation genetic testing (PGT) cycles',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'IVF management in women with complex medical and gynaecological conditions- fibroid uterus, adenomyosis, thin endometrium',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Approach to IVF Treatment',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
           },
           {
             type: 'class',
@@ -2488,70 +4249,457 @@ export const doctors = [
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Her commitment to service excellence and continuous improvement is evident in her ability to manage time effectively while providing unwavering support to patients. She is deeply passionate about delivering high-quality, patient-centred care, drawing from a solid medical background and having earned distinctions in anatomy and surgery during her training. She is multilingual - can give consultations in four languages - Kannada, English, Hindi, and Telugu.',
+                    text: "Dr. Monisha believes that every couple's fertility journey is unique and deserves an individualised approach. She emphasises a comprehensive assessment of both partners before formulating a treatment plan, taking into consideration their medical history, reproductive goals and individual fertility factors.",
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Her approach focuses on personalised ovarian stimulation protocols, meticulous ultrasound-based cycle monitoring and close coordination with the embryology team to optimise treatment outcomes.',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'She places considerable importance on patient counselling, ensuring that couples understand their diagnosis, available treatment options, expected outcomes and limitations. She believes that transparency, empathy and shared decision-making are integral to good fertility care.',
                   },
                 ],
               },
             ],
-            className: 'text-lg text-brandDark my-4 font-content',
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Certifications & Additional Training',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'bulleted-list',
+                children: [
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'MRCOG Part 1 – Royal College of Obstetricians and Gynaecologists (2021)',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Advanced Life Support in Obstetrics (ALSO) – American Academy of Family Physicians',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Basic Course in Biomedical Research – Indian Council of Medical Research (ICMR)',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: '3D Gynaecological Ultrasonography – Bangalore Fetal Medicine Centre',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Professional Memberships',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'bulleted-list',
+                children: [
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Indian Society for Assisted Reproduction (ISAR), Karnataka Chapter',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Federation of Obstetric and Gynaecological Societies of India (FOGSI)',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-three',
+                children: [
+                  {
+                    bold: true,
+                    text: 'Presentations & Publications',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-four',
+                children: [
+                  {
+                    text: 'Paper Presentations',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'bulleted-list',
+            children: [
+              {
+                type: 'list-item',
+                children: [
+                  {
+                    type: 'list-item-child',
+                    children: [
+                      {
+                        type: 'class',
+                        children: [
+                          {
+                            type: 'paragraph',
+                            children: [
+                              {
+                                text: 'Paper presentation at the Karnataka Chapter of ISAR (KISAR) Annual Conference, 2025.',
+                              },
+                            ],
+                          },
+                        ],
+                        className: 'text-lg text-brandDark my-2 font-content',
+                      },
+                    ],
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'heading-four',
+                children: [
+                  {
+                    text: 'Research Publications',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'bulleted-list',
+                children: [
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            type: 'list-item',
+                            children: [
+                              {
+                                type: 'list-item-child',
+                                children: [
+                                  {
+                                    text: 'Thuraka SR, Ravi M. Low-Oestrogen IVF Protocol Leading to Successful Pregnancy in Recurrent Microinvasive Seromucinous Borderline Ovarian Tumour. (2026)',
+                                  },
+                                ],
+                              },
+                            ],
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            type: 'list-item',
+                            children: [
+                              {
+                                type: 'list-item-child',
+                                children: [
+                                  {
+                                    text: 'Ravi M, Puleria R, Singh S, Batra A, Lachyan D. Association of Anogenital Distance with Polycystic Ovarian Syndrome. (2026).',
+                                  },
+                                ],
+                              },
+                            ],
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Ravi M, Singh MK, Kumar S, Singh S, Naik P. To Determine the Quality of Life in Indian Women After Peripartum Hysterectomy Using a Hindi Version of the SF-36 Questionnaire.',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark my-2 font-content',
+          },
+          {
+            type: 'paragraph',
+            children: [
+              {
+                text: '',
+              },
+            ],
           },
         ],
       },
     },
-    id: 'cmc5xttet23kr07o364zcjjrb',
   },
-
-  // {
-  //   name: 'Dr. Anusha S. M',
-  //   qualification: 'MBBS, MS (OBG), M.Ch Reproductive Medicine and Surgery',
-  //   designation: 'Fertility Specialist',
-  //   image: {
-  //     url: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cml6jh4ye0vyh07o11zt2rkq8',
-  //   },
-  //   imageAlt: 'Fertility Specialist Yelahanka',
-  //   bio: {
-  //     raw: {
-  //       children: [
-  //         {
-  //           type: 'class',
-  //           children: [
-  //             {
-  //               type: 'paragraph',
-  //               children: [
-  //                 {
-  //                   text: 'A specialist in Reproductive Medicine and Surgery, Dr. Anusha S. M. is dedicated to helping individuals and couples navigate the complexities of infertility with science and empathy. With an M.Ch. in Reproductive Medicine and extensive training in both embryology and advanced laparoscopy, she offers a rare all round perspective on fertility care. From performing delicate fertility restorative surgeries to managing intricate IVF and ICSI cycles, her work is grounded in evidence based protocols and a deep understanding of reproductive endocrinology. Her academic background, highlighted by research in PCOS specific IVF strategies, ensures that her patients benefit from the most current and effective medical insights.',
-  //                 },
-  //               ],
-  //             },
-  //           ],
-  //           className: 'text-lg text-brandDark my-4 font-content',
-  //         },
-  //         {
-  //           type: 'class',
-  //           children: [
-  //             {
-  //               type: 'paragraph',
-  //               children: [
-  //                 {
-  //                   text: 'Dr. Anusha believes that successful fertility treatment requires more than just clinical skill it requires a personalized, transparent journey. Her practice emphasizes individualized embryo transfer protocols and advanced ultrasound monitoring, tailored to the unique biological and emotional needs of each patient. Whether addressing recurrent implantation failure or exploring fertility preservation, she maintains a focus on multidisciplinary coordination and ethical integrity. By combining surgical precision with compassionate counseling, Dr. Anusha strives to deliver comprehensive care that empowers patients to make informed decisions about their reproductive futures.',
-  //                 },
-  //               ],
-  //             },
-  //           ],
-  //           className: 'text-lg text-brandDark my-4 font-content',
-  //         },
-  //         {
-  //           type: 'paragraph',
-  //           children: [
-  //             {
-  //               text: '\n',
-  //             },
-  //           ],
-  //         },
-  //       ],
-  //     },
-  //   },
-  // },
+  {
+    name: 'Dr. Sahana K',
+    qualification: 'MBBS, MS (OBG), DNB (OBG), FRM',
+    designation: 'Fertility Specialist',
+    image: {
+      url: 'https://ap-south-1.graphassets.com/A7M5IxnSTWGtcRy2NVnmfz/sbq78oflRTqsc65HoRic',
+    },
+    imageAlt: null,
+    bio: {
+      raw: {
+        children: [
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'At GarbhaGudi IVF Centre, we are proud to have Dr. Sahana K as part of our expert team. Dr. Sahana brings a wealth of experience and deep expertise in obstetrics, gynecology, and reproductive medicine. Her compassionate approach and commitment to helping couples achieve their dreams of parenthood make her a valuable asset to our organization.',
+                  },
+                ],
+              },
+            ],
+            className: 'text-base text-brandDark mt-3 font-qs',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Dr. Sahana K’s journey in the field of medicine is marked by her academic brilliance and professional dedication. She began her medical education with an MBBS from Rajiv Gandhi University of Health Sciences, Davanagere, India, completed between 2009 and 2014. She further specialized in obstetrics and gynecology, earning her MS (OBG) from Dr. V.M. Government Medical College, Solapur, India, from 2016 to 2019. Dr. Sahana then achieved a DNB (OBG) from the National Board of Examination, New Delhi, India, in November 2020. Her advanced training was further enhanced by a Fellowship in Reproductive Medicine at the prestigious Gunasheela Surgical & Maternity Hospital, Bengaluru, India.',
+                  },
+                ],
+              },
+            ],
+            className: 'text-base text-brandDark mt-3 font-qs',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Professionally, Dr. Sahana has gained extensive experience in both national and international healthcare settings. She served as a Senior Resident at Dr. V.M. Government Medical College, Solapur, from June 2019 to October 2020, where she honed her skills in obstetrics and gynecology. Later, she worked as a Registrar at Kangaroo Care Hospital, Bengaluru, from February 2022 to June 2022. Most recently, she broadened her expertise as an OBGY Specialist at Better Life Clinic, Dubai, from September 2023 to October 2024.',
+                  },
+                ],
+              },
+            ],
+            className: 'text-base text-brandDark mt-3 font-qs',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Dr. Sahana’s diverse academic and professional background equips her with the knowledge and skills to address even the most complex fertility challenges. Her patient-centric approach and dedication to reproductive health make her a valued member of the GarbhaGudi IVF Centre team. Her goal is to provide not just medical solutions but emotional support, ensuring a seamless and comfortable experience for her patients.',
+                  },
+                ],
+              },
+            ],
+            className: 'text-base text-brandDark mt-3 font-qs',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'With a combination of academic brilliance, global experience, and a compassionate touch, Dr. Sahana is dedicated to turning hope into reality for couples struggling with infertility. Whether it’s advanced IVF procedures, hormonal treatments, or fertility counseling, Dr. Sahana ensures that her patients receive the highest standard of care.',
+                  },
+                ],
+              },
+            ],
+            className: 'text-base text-brandDark mt-3 font-qs',
+          },
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Reach out to us to schedule a consultation with Dr. Sahana and take the first step toward making your dreams come true.',
+                  },
+                ],
+              },
+            ],
+            className: 'text-base text-brandDark mt-3 font-qs',
+          },
+        ],
+      },
+    },
+  },
+  {
+    name: 'Dr. Sowmya Rani Merugu',
+    qualification: 'MBBS, MS (OBG), FRM, Fellowship (Laparoscopic Surgery)',
+    designation: 'Fertility Specialist – GarbhaGudi IVF Centre, Yelahanka',
+    image: {
+      url: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmxenis0g08wc06ppr0nocsgg',
+    },
+    imageAlt: 'IVF Specialist in Bangalore - Dr. Sowmya Rani Merugu',
+    bio: {
+      raw: {
+        children: [
+          {
+            type: 'class',
+            children: [
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Dr. Sowmya Rani Merugu is a highly accomplished Fertility Specialist at GarbhaGudi IVF Centre, Yelahanka, with good experience in Reproductive Medicine, High-Risk Obstetrics, and Minimal Access Surgery. Holding an MS in OBG and fellowships in both Reproductive Medicine and Laparoscopic Surgery, she is recognized for her surgical precision and evidence-based approach. She specializes in advanced IVF management, utilizing innovative techniques like “Embryo Glue” and precision diagnostics to provide couples with the highest standards of modern fertility care.',
+                  },
+                ],
+              },
+              {
+                type: 'paragraph',
+                children: [
+                  {
+                    text: 'Known for her compassionate and holistic philosophy, Dr. Sowmya Rani tailors every treatment plan to meet the unique biological and emotional needs of her patients. Her ability to communicate fluently in six languages—English, Hindi, Telugu, Kannada, Tamil, and Malayalam—allows her to provide deeply personalized and accessible care to a diverse range of families. By integrating cutting-edge surgical interventions with empathetic counseling, she remains dedicated to helping couples navigate their journey to parenthood with confidence and success.',
+                  },
+                ],
+              },
+            ],
+            className: 'text-lg text-brandDark mt-3 font-qs',
+          },
+          {
+            type: 'paragraph',
+            children: [
+              {
+                text: '',
+              },
+            ],
+          },
+        ],
+      },
+    },
+  },
   {
     name: 'Dr. Manasa K A',
     qualification: 'MBBS, MS, DNB (OBG), FRM',
@@ -3393,927 +5541,6 @@ export const doctors = [
     },
   },
   {
-    name: 'Dr. Harshitha P',
-    qualification: 'MBBS, MS (OBG), DNB, FRM',
-    designation: 'Fertility Specialist',
-    image: {
-      url: 'https://ap-south-1.graphassets.com/A7M5IxnSTWGtcRy2NVnmfz/cme74104o06r107pfss7ag45e',
-    },
-    imageAlt: 'dr-harshitha-p',
-    bio: {
-      raw: {
-        children: [
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Dr. Harshitha P is a compassionate fertility specialist with a robust background in reproductive medicine.  She excels in infertility management and high-risk pregnancy care. She has a strong foundation in obstetrics and gynaecology. With an academic background and hands-on experience in handling both high-risk pregnancies and complex infertility cases, she brings a holistic and skilled approach to patient care. Her expertise is further enhanced by adeptness in gynaecology and hysteroscopy, showcasing a unique blend of technical proficiency. Achievements include significantly improving patient outcomes, underscoring a commitment to excellence in the field. Her journey from handling critical obstetric emergencies to mastering advanced fertility procedures demonstrates her versatility and dedication to women’s health.',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Education & Credentials:',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content font-semibold',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Fellowship in Reproductive Medicine (FRM) – RGUHS - Gunasheela Surgical and Maternity Hospital, Bangalore (2025)',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'DNB (OBG) - NBE (2020)',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'M.S. (OBG) – JSS Medical College, Mysore (2020)',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'MBBS – JSS Medical College, Mysore (2016)\n',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Experience & Expertise:',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content font-semibold',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Senior Resident, ESICH ',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Senior Resident, MMCRI ',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Registrar, Kangaroo Care',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Approach to IVF Treatment:',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content font-semibold',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Dr. Harshitha follows a compassionate and evidence-based approach to fertility care. She believes in tailoring each treatment plan to suit the unique needs of the couple, with emphasis on open communication, emotional support, and ethical practice. Her training in reproductive medicine enables her to handle both common and complex infertility scenarios effectively.',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Key Features of Treatment',
-                  },
-                  {
-                    text: ':',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content font-semibold',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Expertise in advanced assisted reproductive technologies including IUI, IVF, ICSI, and fertility preservation.',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Dedicated to personalized patient care and staying current with innovations in fertility science.',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Gynaecology Hysteroscopy',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'High-Risk Pregnancy\nIntegration of the latest reproductive technologies\nComprehensive patient care from diagnosis to delivery\nFocus on patient comfort, transparency, and results',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Conferences/ workshops',
-                  },
-                  {
-                    text: ' ',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content font-semibold',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'South ISAR 2024- Bangalore ',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'AICOG 2020- Lucknow ',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'KSOG 2019 - Bellary',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Workshop On Postpartum Intrauterine Contraceptive Device (Ppiucd) - Figo Fogsi Initiative ( Mysore 2018)',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Workshop On Pelvic Organ Prolapse',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Ethiskills Workshop Conducted By Johnson And Johnson( Mysore 2019)',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Workshop On Urogynaecology',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'heading-three',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Papers Presented / Published',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content font-semibold',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: ' A case of ruptured non-communicating rudimentary horn with previous LSCS at 18 weeks- KSOG 2019',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Paper - "Course and outcome of pregnant and postpartum women with psychiatric disorders " at AICOG 2020',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Paper- “ A prospective comparative study of Gnrh anta his versus PPOS in COS” - South ISAR 2024',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Journal -Clinical effect of lymphocyte immunotherapy on patients with unexplained recurrent spontaneous abortion- TAPISAR  2024',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'paragraph',
-            children: [
-              {
-                text: '',
-              },
-            ],
-          },
-        ],
-      },
-    },
-    id: 'cmcysobbq0tf607pm3juiu7id',
-  },
-  {
-    name: 'Dr. Radha Puchalapalli',
-    qualification: 'MBBS, DGO, FRM',
-    designation: 'Fertility Specialist',
-    image: {
-      url: 'https://ap-south-1.graphassets.com/A7M5IxnSTWGtcRy2NVnmfz/cmfc7r9gn1m6908o7dr61m4b2',
-    },
-    imageAlt: 'Fertility Specialist Hosur',
-    bio: {
-      raw: {
-        children: [
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Dr. Radha Puchalapalli is a compassionate and experienced gynecologist and fertility specialist with a strong foundation in reproductive medicine. With over 6 years of clinical experience across rural development and private hospital settings, she has dedicated her career to supporting women and couples in their journey towards parenthood. Her multilingual ability (Telugu, Kannada, Hindi, Tamil, and English) enables her to connect deeply with patients from diverse backgrounds.',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'heading-three',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Education & Credentials',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content font-semibold',
-          },
-          {
-            type: 'bulleted-list',
-            children: [
-              {
-                type: 'list-item',
-                children: [
-                  {
-                    type: 'list-item-child',
-                    children: [
-                      {
-                        type: 'class',
-                        children: [
-                          {
-                            type: 'paragraph',
-                            children: [
-                              {
-                                bold: true,
-                                text: 'Medical Degree (MBBS):',
-                              },
-                              {
-                                text: ' Sri Venkateswara Govt. Medical College, Tirupati, Andhra Pradesh (2000–2006)',
-                              },
-                            ],
-                          },
-                        ],
-                        className: 'text-lg text-brandDark my-4 font-content',
-                      },
-                    ],
-                  },
-                ],
-              },
-              {
-                type: 'list-item',
-                children: [
-                  {
-                    type: 'list-item-child',
-                    children: [
-                      {
-                        type: 'class',
-                        children: [
-                          {
-                            type: 'paragraph',
-                            children: [
-                              {
-                                bold: true,
-                                text: 'DGO (Postgraduate Diploma in Obstetrics & Gynecology):',
-                              },
-                              {
-                                text: ' Kurnool Govt. Medical College, Andhra Pradesh (2008–2010)',
-                              },
-                            ],
-                          },
-                        ],
-                        className: 'text-lg text-brandDark my-4 font-content',
-                      },
-                    ],
-                  },
-                ],
-              },
-              {
-                type: 'list-item',
-                children: [
-                  {
-                    type: 'list-item-child',
-                    children: [
-                      {
-                        type: 'class',
-                        children: [
-                          {
-                            type: 'paragraph',
-                            children: [
-                              {
-                                bold: true,
-                                text: 'Fellowship in Reproductive Medicine (FRM, ICOG Certified):',
-                              },
-                              {
-                                text: ' Dr. Patil’s Fertility Center, Bangalore (2019)',
-                              },
-                            ],
-                          },
-                        ],
-                        className: 'text-lg text-brandDark my-4 font-content',
-                      },
-                    ],
-                  },
-                ],
-              },
-            ],
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'heading-three',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Experience & Expertise',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content font-semibold',
-          },
-          {
-            type: 'bulleted-list',
-            children: [
-              {
-                type: 'list-item',
-                children: [
-                  {
-                    type: 'list-item-child',
-                    children: [
-                      {
-                        type: 'class',
-                        children: [
-                          {
-                            type: 'paragraph',
-                            children: [
-                              {
-                                bold: true,
-                                text: '2 years',
-                              },
-                              {
-                                text: ' at Rural Development Trust Hospital (RDT Hospital), Anantapur, Andhra Pradesh',
-                              },
-                            ],
-                          },
-                        ],
-                        className: 'text-lg text-brandDark my-4 font-content',
-                      },
-                    ],
-                  },
-                ],
-              },
-              {
-                type: 'list-item',
-                children: [
-                  {
-                    type: 'list-item-child',
-                    children: [
-                      {
-                        type: 'class',
-                        children: [
-                          {
-                            type: 'paragraph',
-                            children: [
-                              {
-                                bold: true,
-                                text: '4 years',
-                              },
-                              {
-                                text: ' in Private Hospital practice, Chittoor, Andhra Pradesh',
-                              },
-                            ],
-                          },
-                        ],
-                        className: 'text-lg text-brandDark my-4 font-content',
-                      },
-                    ],
-                  },
-                ],
-              },
-              {
-                type: 'list-item',
-                children: [
-                  {
-                    type: 'list-item-child',
-                    children: [
-                      {
-                        type: 'class',
-                        children: [
-                          {
-                            type: 'paragraph',
-                            children: [
-                              {
-                                text: 'Expertise in ',
-                              },
-                              {
-                                bold: true,
-                                text: 'Infertility Management, Assisted Reproductive Techniques, Gynecological Disorders, and Patient-Centric Fertility Care',
-                              },
-                            ],
-                          },
-                        ],
-                        className: 'text-lg text-brandDark my-4 font-content',
-                      },
-                    ],
-                  },
-                ],
-              },
-            ],
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'heading-three',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Certifications',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content font-semibold',
-          },
-          {
-            type: 'bulleted-list',
-            children: [
-              {
-                type: 'list-item',
-                children: [
-                  {
-                    type: 'list-item-child',
-                    children: [
-                      {
-                        type: 'class',
-                        children: [
-                          {
-                            type: 'paragraph',
-                            children: [
-                              {
-                                text: 'Fellowship in Reproductive Medicine (ICOG Certified, 2019)',
-                              },
-                            ],
-                          },
-                        ],
-                        className: 'text-lg text-brandDark my-4 font-content',
-                      },
-                    ],
-                  },
-                ],
-              },
-            ],
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'heading-three',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Approach to IVF Treatment',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content font-semibold',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Dr. Radha believes in a ',
-                  },
-                  {
-                    bold: true,
-                    text: 'holistic and empathetic approach',
-                  },
-                  {
-                    text: ' to fertility care. She combines evidence-based medical practices with personalized treatment plans, ensuring that every couple receives compassionate guidance and advanced reproductive solutions tailored to their unique needs.',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content',
-          },
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'heading-three',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Key Features of Treatment',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark my-4 font-content font-semibold',
-          },
-          {
-            type: 'bulleted-list',
-            children: [
-              {
-                type: 'list-item',
-                children: [
-                  {
-                    type: 'list-item-child',
-                    children: [
-                      {
-                        type: 'class',
-                        children: [
-                          {
-                            type: 'paragraph',
-                            children: [
-                              {
-                                text: 'Patient-centered fertility care',
-                              },
-                            ],
-                          },
-                        ],
-                        className: 'text-lg text-brandDark my-4 font-content',
-                      },
-                    ],
-                  },
-                ],
-              },
-              {
-                type: 'list-item',
-                children: [
-                  {
-                    type: 'list-item-child',
-                    children: [
-                      {
-                        type: 'class',
-                        children: [
-                          {
-                            type: 'paragraph',
-                            children: [
-                              {
-                                text: 'Expertise in IVF, IUI, and advanced reproductive medicine',
-                              },
-                            ],
-                          },
-                        ],
-                        className: 'text-lg text-brandDark my-4 font-content',
-                      },
-                    ],
-                  },
-                ],
-              },
-              {
-                type: 'list-item',
-                children: [
-                  {
-                    type: 'list-item-child',
-                    children: [
-                      {
-                        type: 'class',
-                        children: [
-                          {
-                            type: 'paragraph',
-                            children: [
-                              {
-                                text: 'Multilingual communication for better patient understanding',
-                              },
-                            ],
-                          },
-                        ],
-                        className: 'text-lg text-brandDark my-4 font-content',
-                      },
-                    ],
-                  },
-                ],
-              },
-              {
-                type: 'list-item',
-                children: [
-                  {
-                    type: 'list-item-child',
-                    children: [
-                      {
-                        type: 'class',
-                        children: [
-                          {
-                            type: 'paragraph',
-                            children: [
-                              {
-                                text: 'Experience in both rural and urban healthcare setups',
-                              },
-                            ],
-                          },
-                        ],
-                        className: 'text-lg text-brandDark my-4 font-content',
-                      },
-                    ],
-                  },
-                ],
-              },
-              {
-                type: 'list-item',
-                children: [
-                  {
-                    type: 'list-item-child',
-                    children: [
-                      {
-                        type: 'class',
-                        children: [
-                          {
-                            type: 'paragraph',
-                            children: [
-                              {
-                                text: 'Ethical and evidence-based medical practice',
-                              },
-                            ],
-                          },
-                        ],
-                        className: 'text-lg text-brandDark my-4 font-content',
-                      },
-                    ],
-                  },
-                ],
-              },
-            ],
-          },
-          {
-            type: 'paragraph',
-            children: [
-              {
-                text: '\n',
-              },
-            ],
-          },
-        ],
-      },
-    },
-  },
-  {
     name: 'Dr. Harshita Guruprasad',
     qualification: 'MBBS, DNB (OBG), FMAS, FRM',
     designation: 'Fertility Specialist',
@@ -4338,7 +5565,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4354,7 +5580,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4362,12 +5587,13 @@ export const doctors = [
               {
                 type: 'paragraph',
                 children: [
-                  { text: 'FMAS – Fellowship in Minimal Access Surgery' },
+                  {
+                    text: 'FMAS – Fellowship in Minimal Access Surgery',
+                  },
                 ],
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4382,18 +5608,20 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
                 type: 'paragraph',
-                children: [{ text: 'DNB (OBG)' }],
+                children: [
+                  {
+                    text: 'DNB (OBG)',
+                  },
+                ],
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4408,7 +5636,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4423,7 +5650,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4439,7 +5665,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4454,7 +5679,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4469,7 +5693,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4484,7 +5707,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4499,7 +5721,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4514,7 +5735,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4530,7 +5750,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4545,7 +5764,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4561,7 +5779,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4576,7 +5793,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4591,7 +5807,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4606,7 +5821,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4622,7 +5836,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4637,7 +5850,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4652,7 +5864,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4667,7 +5878,6 @@ export const doctors = [
               },
             ],
           },
-
           {
             type: 'class',
             className: 'text-lg text-brandDark my-4 font-content',
@@ -4682,48 +5892,6 @@ export const doctors = [
               },
             ],
           },
-
-          {
-            type: 'paragraph',
-            children: [{ text: '' }],
-          },
-        ],
-      },
-    },
-  },
-  {
-    name: 'Dr. Sowmya Rani Merugu',
-    qualification: 'MBBS, MS (OBG), FRM, Fellowship (Laparoscopic Surgery)',
-    designation: 'Fertility Specialist – GarbhaGudi IVF Centre, Kalyan Nagar',
-    image: {
-      url: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmo3x0v8nblmw07pnajpsreyy',
-    },
-    imageAlt: 'IVF Specialist in Bangalore - Dr. Sowmya Rani Merugu',
-    bio: {
-      raw: {
-        children: [
-          {
-            type: 'class',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Dr. Sowmya Rani Merugu is a highly accomplished Fertility Specialist at GarbhaGudi IVF Centre, Kalyan Nagar, with good experience in Reproductive Medicine, High-Risk Obstetrics, and Minimal Access Surgery. Holding an MS in OBG and fellowships in both Reproductive Medicine and Laparoscopic Surgery, she is recognized for her surgical precision and evidence-based approach. She specializes in advanced IVF management, utilizing innovative techniques like “Embryo Glue” and precision diagnostics to provide couples with the highest standards of modern fertility care.',
-                  },
-                ],
-              },
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Known for her compassionate and holistic philosophy, Dr. Sowmya Rani tailors every treatment plan to meet the unique biological and emotional needs of her patients. Her ability to communicate fluently in six languages—English, Hindi, Telugu, Kannada, Tamil, and Malayalam—allows her to provide deeply personalized and accessible care to a diverse range of families. By integrating cutting-edge surgical interventions with empathetic counseling, she remains dedicated to helping couples navigate their journey to parenthood with confidence and success.',
-                  },
-                ],
-              },
-            ],
-            className: 'text-lg text-brandDark mt-3 font-qs',
-          },
           {
             type: 'paragraph',
             children: [
@@ -4737,1181 +5905,447 @@ export const doctors = [
     },
   },
   {
-    name: 'Dr. Shalini Venkatappa',
-    qualification: 'MBBS, MD(OBG), DNB, MNAMS, FRM',
-    designation: 'Fertility Specialist',
-    image: {
-      url: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmrdgifnp0i3k07o9cyfzrg6h',
-    },
-    imageAlt: 'Dr. Shalini Venkatappa',
-    bio: {
-      raw: {
-        children: [
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Dr. Shalini Venkatappa is an ambitious and dedicated Fertility Specialist at GarbhaGudi IVF Centre, Kalyan Nagar, with a strong commitment to excellence in patient care, diagnosis, and treatment across Obstetrics, Gynaecology, and Reproductive Medicine. A proud graduate from PGIMER Chandigarh, one of India’s premier apex institutes, she brings a solid foundation in advanced clinical expertise and a deep passion for women’s health. She is highly regarded for her exceptional communication skills, superior work ethic, and deeply compassionate, patient-centric approach to reproductive healthcare. She has participated in numerous fertility workshops and conferences.',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Education & Credentials:',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'MBBS – Kempe Gowda Institute of Medical Sciences (KIMS), Bengaluru, 2016',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'M.D. in Obstetrics & Gynaecology – Post Graduate Institute of Medical Education and Research (PGIMER), Chandigarh, 2021',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'DNB in Obstetrics & Gynaecology – National Board of Examinations in Medical Sciences',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Fellowship in Reproductive Medicine – Rajiv Gandhi University of Health Sciences (RGUHS), 2026, Milann Fertility and Birthing Centre, Bengaluru',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Clinical Attachment in Reproductive Medicine – St Mary’s Hospital, Manchester University, NHS, Manchester',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Experience & Expertise:',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Senior Resident (Reproductive Medicine) – Jindal IVF and Sant Memorial Nursing Home, Chandigarh (11/2023 – 08/2024)',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Senior Resident (Obstetrics & Gynaecology) – Government Medical College and Hospital (GMCH-32), Chandigarh (06/2022 – 11/2023)',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Registrar – Cloudnine Hospital, Bengaluru (11/2021 – 04/2022)',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Junior Resident – PGIMER, Chandigarh (01/2018 – 06/2021)',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Core Expertise & Skills:',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Reproductive Medicine & IVF: Ovulation induction, controlled ovarian stimulation, luteal phase support, endometrial preparation, third-party reproduction, and fertility preservation.',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Advanced Procedures: Hands-on experience in oocyte retrieval, embryo transfer, and Intrauterine Insemination (IUI).',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Ultrasound Applications: Follicular monitoring, Doppler studies, saline infusion sonography, and early pregnancy scans.',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'High-Risk Obstetrics: Performed over 300 independent Cesarean sections (Placenta previa, ruptured uterus, eclampsia) and provided comprehensive management of IVF-conceived pregnancies.',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Gynaecological Surgery: Performed laparoscopic/hysteroscopic surgeries (endometriosis, myomectomy, septal resection, adhesiolysis).',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Certifications:',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'MRCOG Part 2 – Royal College of Obstetricians and Gynaecologists, UK (2025)',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'MRCOG Part 1 – Royal College of Obstetricians and Gynaecologists, UK (2022)',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'ISUOG Basic Ultrasound Online Training Certification (2025)',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Memberships:',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Member of the National Academy of Medical Sciences (MNAMS)',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Member of the Indian Fertility Society (IFS)',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Approach to IVF Treatment:',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Dr. Shalini believes in an evidence-based, highly individualized approach to fertility care. Drawing from her comprehensive training in both the NHS clinical pathways (UK) and India’s premier medical institutes, she emphasizes absolute technical precision during delicate procedures like embryo transfers and egg retrievals. She couples this clinical exactness with a deeply compassionate communication style, ensuring patients are thoroughly educated and emotionally supported throughout their IVF journey. Her focus remains heavily tied to individualized patient management and optimization—ensuring safety and maximizing success rates.',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Key Features of Treatment:',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Comprehensive Ultrasound Monitoring: Utilizing advanced Doppler and saline infusion scans to meticulously time cycles.',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Evidence-Based Protocols: Tailored IVF stimulation and luteal support based on cutting-edge research.',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Advanced Surgical Interventions: Pre-IVF optimization via fertility-enhancing laparoscopic and hysteroscopic surgeries.',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Special/Difficult Fertility Cases Handled:',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Advanced Reproductive Strategies: Management of severe diminished ovarian reserve, recurrent implantation failure, recurrent pregnancy losses and third-party reproduction.',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Complex Gynaecological Pathologies: Surgical and medical management of severe endometriosis, fibroid uterus, and intrauterine adhesions compromising fertility.',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Critical Obstetric Crisis: Successfully managed life-threatening presentations such as ruptured ectopic pregnancies, peripartum cardiomyopathy, severe pre-eclampsia, and emergency uterine ruptures.',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Paper Presentations:',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Correlation of serum AMH with embryo ploidy in IVF cycle – Fertivision 2025, Delhi NCR',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'The scars you cannot see are the hardest to heal – East Zone Yuva FOGSI 2021',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Novel concept of ovarian preservation in premenopausal women with stage 1 endometrial cancer: a case report of a 35-year-old – North Zone Yuva FOGSI 2021, Chandigarh',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Ultraconservative, Fertility Sparing Treatment of Bilateral Borderline Ovarian Tumours: A Case Report of a 19-Year-Old – FOGSI PG Forum 2020',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'A rare case of maternal adrenal haemorrhage occurring in near-term gestation – AICOG 2020, Lucknow',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Publications:',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Evaluation of preoperative carbohydrate loading compared to preoperative fasting for enhanced recovery after elective gynaecological surgeries – International Journal of Reproduction, Contraception, Obstetrics and Gynaecology (11/2024)',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Never Let Failure Get Your Heart – A Case of Successfully Managed Peripartum Cardiomyopathy – J Gynecol (07/2023)',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'COVID-19 Vaccination in Pregnancy: International Recommendations at a Glimpse – Asian Research Journal of Gynaecology and Obstetrics (10/2021)',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'paragraph',
-            children: [{ text: '' }],
-          },
-        ],
-      },
-    },
-  },
-  {
-    name: 'Dr. Aishwarya Musunuru',
+    name: 'Dr. Sahana M',
     qualification: 'MBBS, MS (OBG), FRM',
     designation: 'Fertility Specialist',
     image: {
-      url: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmsealtx81w0f07pd5nh9spu6',
+      url: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmw095e8ee05s06pgnbka1ih0',
     },
-    imageAlt: 'IVF Specialist in Bangalore - Dr. Aishwarya Musunuru',
+    imageAlt: 'Dr. Sahana M',
     bio: {
       raw: {
         children: [
           {
             type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Dr. Aishwarya is a dedicated Obstetrician and Gynaecologist with focused expertise in reproductive medicine and infertility management. Known for an empathetic attitude towards patients and colleagues, she combines strong clinical acumen with a passion for evidence-based practice, assisted reproductive technologies (ART), and reproductive endocrinology. With an exceptional hunger for learning and a keen interest in surgical interventions, she is deeply committed to guideline-driven care and emerging fertility therapies.',
+                    text: 'Dr. Sahana is a highly skilled and immensely dedicated obstetrician and gynaecologist, with a passion for patient care. She places immense importance on patient diagnosis and treatment recommendations, and possesses excellent surgical knowledge. She has good social and interpersonal skills. She is highly motivated and an efficient team player. Also, very good at managing emergencies and nursing staff.',
                   },
                 ],
               },
             ],
+            className: 'text-lg text-brandDark my-2 font-content',
           },
-
           {
             type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
-                type: 'paragraph',
+                type: 'heading-three',
                 children: [
                   {
                     bold: true,
-                    text: 'Education & Credentials:',
+                    text: 'Education & Credentials',
                   },
                 ],
               },
             ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
           },
-
           {
             type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
-                type: 'paragraph',
+                type: 'bulleted-list',
                 children: [
                   {
-                    text: 'MBBS – Dr. Pinnamaneni Siddhartha Institute of Medical Sciences and Research Foundation – Gold Medalist in Gynaecology',
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            bold: true,
+                            text: 'Medical Degree: MBBS',
+                          },
+                          {
+                            text: ': Sapthagiri Institute of Medical Sciences',
+                          },
+                        ],
+                      },
+                    ],
                   },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
                   {
-                    text: 'MS (OBG) – Dr. Pinnamaneni Siddhartha Institute of Medical Sciences and Research Foundation',
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            bold: true,
+                            text: 'M.S. in Obstetrics & Gynaecology',
+                          },
+                          {
+                            text: ': KIMS, Bangalore',
+                          },
+                        ],
+                      },
+                    ],
                   },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
                   {
-                    text: 'FRM – GarbhaGudi IVF Centre',
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            bold: true,
+                            text: '(FRM)',
+                          },
+                          {
+                            text: ' ',
+                          },
+                          {
+                            bold: true,
+                            text: 'Fellowship in Reproductive Medicine: ',
+                          },
+                          {
+                            text: 'Indra IVF, Bangalore',
+                          },
+                        ],
+                      },
+                    ],
                   },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
                   {
-                    bold: true,
-                    text: 'Experience & Expertise:',
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            bold: true,
+                            text: 'MRCOG Exam',
+                          },
+                        ],
+                      },
+                    ],
                   },
                 ],
               },
             ],
+            className: 'text-lg text-brandDark my-2 font-content',
           },
-
           {
             type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Consultant in Reproductive Medicine – Dr. Kamini Rao Hospitals, Bangalore',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Fellow – GarbhaGudi IVF Centre',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Senior Resident – Old Government General Hospital, Vijayawada, AP',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Pandemic Response & General COVID Ward Duties – Department of OBG at Old GGH & Pinnamaneni Siddhartha Institute',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
+                type: 'heading-three',
                 children: [
                   {
                     bold: true,
-                    text: 'Certifications:',
+                    text: 'Experience & Expertise',
                   },
                 ],
               },
             ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
           },
-
           {
             type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
-                type: 'paragraph',
+                type: 'bulleted-list',
                 children: [
                   {
-                    text: 'MRCOG (Royal College of Obstetricians & Gynaecologists) – Completed Part 1 and Part 2',
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Fertility Specialist – Indra IVF',
+                          },
+                        ],
+                      },
+                    ],
                   },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
                   {
-                    bold: true,
-                    text: 'Awards & Recognition:',
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: '⁠Senior Resident (Obstetrics & Gynaecology) Bowring and Lady Curzon Hospital',
+                          },
+                        ],
+                      },
+                    ],
                   },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
                   {
-                    text: 'Gold Medal in Gynaecology during MBBS',
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: '⁠OBG Specialist – Siddaish Road Referral Hospital',
+                          },
+                        ],
+                      },
+                    ],
                   },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
                   {
-                    text: 'Best Case Report Award at South ISAR (August 2025) for Targeted Hormonal Therapy according to Aphrodite Criteria in Male Infertility',
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: '⁠Junior Resident – PG Training in OBG/Gyn. – KIMS, Bangalore',
+                          },
+                        ],
+                      },
+                    ],
                   },
                 ],
               },
             ],
+            className: 'text-lg text-brandDark my-2 font-content',
           },
-
           {
             type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
-                type: 'paragraph',
-                children: [
-                  {
-                    bold: true,
-                    text: 'Approach to IVF Treatment:',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Dr. Aishwarya believes in a highly analytical, evidence-based, and personalized approach to fertility care. Rather than a one-size-fits-all protocol, she uses emerging therapies and precise reproductive endocrinology metrics to optimize follicular response and oocyte quality. Guided by international guidelines, her practice emphasizes patient empathy, clear communication, and absolute safety at every step of the assisted reproductive journey.',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
+                type: 'heading-three',
                 children: [
                   {
                     bold: true,
-                    text: 'Key Features of Treatment:',
+                    text: 'Core Expertise & Skills',
                   },
                 ],
               },
             ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
           },
-
           {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
+            type: 'bulleted-list',
             children: [
               {
-                type: 'paragraph',
+                type: 'list-item',
                 children: [
                   {
-                    text: 'Guideline-Driven Protocols: Strict adherence to evidence-based international standards in ART and reproductive endocrinology.',
+                    type: 'list-item-child',
+                    children: [
+                      {
+                        type: 'class',
+                        children: [
+                          {
+                            type: 'list-item',
+                            children: [
+                              {
+                                type: 'list-item-child',
+                                children: [
+                                  {
+                                    type: 'paragraph',
+                                    children: [
+                                      {
+                                        bold: true,
+                                        text: 'Reproductive Medicine & IVF:',
+                                      },
+                                      {
+                                        text: ' Ovulation induction, controlled ovarian stimulation, luteal phase support, endometrial preparation, and fertility preservation.',
+                                      },
+                                    ],
+                                  },
+                                ],
+                              },
+                            ],
+                          },
+                          {
+                            type: 'list-item',
+                            children: [
+                              {
+                                type: 'list-item-child',
+                                children: [
+                                  {
+                                    type: 'paragraph',
+                                    children: [
+                                      {
+                                        bold: true,
+                                        text: 'Advanced Procedures:',
+                                      },
+                                      {
+                                        text: ' Hands-on experience in Laparoscopy & Hysteroscopy surgeries.',
+                                      },
+                                    ],
+                                  },
+                                ],
+                              },
+                            ],
+                          },
+                          {
+                            type: 'list-item',
+                            children: [
+                              {
+                                type: 'list-item-child',
+                                children: [
+                                  {
+                                    type: 'paragraph',
+                                    children: [
+                                      {
+                                        bold: true,
+                                        text: 'Ultrasound Applications:',
+                                      },
+                                      {
+                                        text: ' Follicular monitoring, Doppler studies, saline infusion sonography, and early pregnancy scans.',
+                                      },
+                                    ],
+                                  },
+                                ],
+                              },
+                            ],
+                          },
+                          {
+                            type: 'list-item',
+                            children: [
+                              {
+                                type: 'list-item-child',
+                                children: [
+                                  {
+                                    type: 'paragraph',
+                                    children: [
+                                      {
+                                        bold: true,
+                                        text: 'High-Risk Obstetrics:',
+                                      },
+                                      {
+                                        text: ' Provided comprehensive management of high-risk pregnancies. ',
+                                      },
+                                    ],
+                                  },
+                                ],
+                              },
+                            ],
+                          },
+                        ],
+                        className: 'text-lg text-brandDark my-2 font-content',
+                      },
+                    ],
                   },
                 ],
               },
             ],
           },
-
           {
             type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Data-Optimized Triggers: Utilizing advanced parameters—such as post-trigger serum progesterone levels—to maximize the Follicle-to-Oocyte Index (FOI) and mature oocyte yield.',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Comprehensive Male & Female Infertility Care: Deep integration of targeted therapies, including specialized criteria for male factor infertility management.',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Advanced Surgical Interventions: A keen focus on reproductive surgeries to optimize the uterine environment before embryo transfer.',
-                  },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
+                type: 'heading-three',
                 children: [
                   {
                     bold: true,
-                    text: 'Research Contributions:',
+                    text: 'Paper Presentations',
                   },
                 ],
               },
             ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
           },
-
           {
             type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
-                type: 'paragraph',
+                type: 'numbered-list',
                 children: [
                   {
-                    text: 'Fellowship Thesis: Evaluated the association of post-trigger serum Progesterone levels with the Follicle-to-Oocyte Index and Oocyte Maturation Rate in women undergoing ICSI cycles.',
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: ' Presented a paper at a national-level conference (AICOG 2023) on “INTRAHEPATIC CHOLESTASIS OF PREGNANCY OBSTETRIC AND PERINATAL OUTCOME–A CASE SERIES.',
+                          },
+                        ],
+                      },
+                    ],
                   },
-                ],
-              },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
                   {
-                    text: 'Post-Graduation Thesis: Comparative study of combination and concurrent methods of Foley bulb and vaginal Misoprostol versus vaginal Misoprostol alone for cervical ripening and labour induction.',
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Presented a paper and achieved 1 st place at a state-level conference (KSOGA 2022) on “CERVICAL ECTOPIC PREGNANCY– A CASE SERIES.',
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    type: 'list-item',
+                    children: [
+                      {
+                        type: 'list-item-child',
+                        children: [
+                          {
+                            text: 'Presented a poster at a state-level conference (KSOGA 2021) on “RARE CASE OF ISOLATED TORSION OF HYDROSALPINX MIMICKINGLEFT TUBALECTOPIC PREGNANCY',
+                          },
+                        ],
+                      },
+                    ],
                   },
                 ],
               },
             ],
+            className: 'text-lg text-brandDark my-2 font-content',
           },
-
           {
             type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
-                type: 'paragraph',
+                type: 'heading-three',
                 children: [
                   {
                     bold: true,
-                    text: 'Presentations:',
+                    text: 'PUBLICATIONS',
                   },
                 ],
               },
             ],
+            className: 'text-lg text-brandDark my-4 font-content font-semibold',
           },
-
           {
             type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
             children: [
               {
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Male Infertility Excellence: Successfully presented award-winning case work on managing complex male infertility using targeted hormonal therapy according to Aphrodite Criteria (South ISAR, 2025).',
+                    text: 'International Publication “Study of Medical Termination of Pregnancy Profile Between 20-24 Weeks Period of Gestation in Tertiary Care Center”',
                   },
                 ],
               },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
               {
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'Oocyte Optimization: Presented research on correlating post-trigger serum progesterone levels with the specific number of mature oocytes retrieved in complex ICSI cycles (ISAR Ahmedabad, 2026).',
+                    text: 'MAK HILL Research Journal of Medical Sciences',
                   },
                 ],
               },
-            ],
-          },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
               {
                 type: 'paragraph',
                 children: [
                   {
-                    text: 'High-Risk / Unusual Presentations: Managed and documented highly complex cases, including a rare presentation of tuberculosis in pregnancy (Yuva-FOGSI, 2021) and advanced Stage 4 Ovarian malignancy presenting as a Sister Mary Joseph nodule (State Conference, 2019).',
+                    text: 'doi: 10.36478/makrjms.2024.12.467.473',
                   },
                 ],
               },
             ],
+            className: 'text-lg text-brandDark my-2 font-content',
           },
-
-          {
-            type: 'class',
-            className: 'text-lg text-brandDark my-4 font-content',
-            children: [
-              {
-                type: 'paragraph',
-                children: [
-                  {
-                    text: 'Published Peer-Reviewed Research: Published clinical studies on post-catheterization bacteriuria in OBG surgeries and comparative perinatal outcomes following corticosteroid courses in elective caesarean deliveries.',
-                  },
-                ],
-              },
-            ],
-          },
-
           {
             type: 'paragraph',
-            children: [{ text: '' }],
+            children: [
+              {
+                text: '',
+              },
+            ],
           },
         ],
       },

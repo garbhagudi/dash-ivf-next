@@ -5,20 +5,40 @@ export const landingNextDoctorMeta = {
     locations: ['Hanumanthanagar', 'Jayanagar', 'Electronic City'],
     languages: ['English', 'Kannada', 'Hindi'],
   },
+  'Dr. S R Raajam Murali': {
+    experience: '20+ years in fertility treatment',
+    locations: ['Hanumanthnagar', 'Bangalore'],
+    languages: ['English', 'Tamil', 'Kannada', 'Hindi'],
+  },
   'Dr Aparna N': {
     experience: '10+ years in fertility care',
     locations: ['Kalyan Nagar', 'Bangalore'],
     languages: ['English', 'Kannada', 'Hindi', 'Tamil', 'Malayalam', 'Telugu'],
+  },
+  'Dr. Chinmayie R': {
+    experience: 'Experienced fertility specialist',
+    locations: ['Electronic City'],
+    languages: ['English', 'Kannada', 'Hindi'],
   },
   'Dr Deepthi Venkatesh': {
     experience: '10+ years clinical fertility',
     locations: ['Nagarbhavi', 'Bangalore'],
     languages: ['English', 'Kannada', 'Hindi'],
   },
-  'Dr Priyanka Rani': {
-    experience: '10+ years in reproductive medicine',
+  'Dr. Poornima M S': {
+    experience: 'Experienced fertility specialist',
+    locations: ['Jayanagar', 'Bangalore'],
+    languages: ['Kannada', 'English', 'Hindi', 'Tamil', 'Telugu'],
+  },
+  'Dr. Sahana Natarajan': {
+    experience: 'Experienced fertility specialist',
+    locations: ['Kalyan Nagar'],
+    languages: ['Kannada', 'English', 'Tamil'],
+  },
+  'Dr. Varsha Patil': {
+    experience: 'Experienced fertility specialist',
     locations: ['Electronic City', 'Bangalore'],
-    languages: ['Kannada', 'English', 'Hindi'],
+    languages: ['Kannada', 'English'],
   },
   'Dr Shweta Ashok Harnal': {
     experience: '10+ years in fertility treatment',
@@ -30,67 +50,35 @@ export const landingNextDoctorMeta = {
     locations: ['Jayanagar', 'Bangalore'],
     languages: ['Kannada', 'English', 'Telugu', 'Hindi'],
   },
-  'Dr. Anusha S. M': {
+  'Dr. Shalini Venkatappa': {
     experience: 'Experienced fertility specialist',
-    locations: ['Yelahanka', 'Bangalore'],
+    locations: ['Kalyan Nagar', 'Bangalore'],
     languages: ['Kannada', 'English', 'Hindi'],
   },
-  'Dr. Harshitha P': {
+  'Dr. Monisha Ravi': {
     experience: 'Experienced fertility specialist',
-    locations: ['New BEL Road', 'Bangalore'],
-    languages: ['English', 'Kannada', 'Hindi', 'Telugu'],
-  },
-  'Dr. Manasa K A': {
-    experience: 'Experienced fertility specialist',
-    locations: ['Davanagere', 'Karnataka'],
-    languages: ['English', 'Hindi', 'Kannada', 'Telugu'],
-  },
-  'Dr. P. V. Vasavi Devi': {
-    experience: 'Experienced fertility specialist',
-    locations: ['Marathahalli', 'Bangalore'],
-    languages: ['English', 'Hindi', 'Kannada', 'Telugu'],
-  },
-  'Dr. Poornima M S': {
-    experience: 'Experienced fertility specialist',
-    locations: ['Jayanagar', 'Bangalore'],
-    languages: ['Kannada', 'English', 'Hindi', 'Tamil', 'Telugu'],
-  },
-  'Dr. Radha Puchalapalli': {
-    experience: 'Experienced fertility specialist',
-    locations: ['Hosur', 'Tamil Nadu'],
-    languages: ['Tamil', 'Telugu', 'Kannada', 'English', 'Hindi'],
-  },
-  'Dr. S R Raajam Murali': {
-    experience: '20+ years in fertility treatment',
-    locations: ['Hanumanthnagar', 'Bangalore'],
-    languages: ['English', 'Tamil', 'Kannada', 'Hindi'],
+    locations: ['New BEL Road'],
+    languages: ['Kannada', 'English', 'Hindi'],
   },
   'Dr. Sahana K': {
     experience: 'Experienced fertility specialist',
     locations: ['Nagarbhavi', 'Bangalore'],
     languages: ['Kannada', 'English', 'Hindi', 'Tamil', 'Telugu', 'Marathi'],
   },
-  'Dr. Varsha Patil': {
-    experience: 'Experienced fertility specialist',
-    locations: ['Electronic City', 'Bangalore'],
-    languages: ['Kannada', 'English'],
-  },
-  'Dr. Shalini Venkatappa': {
-    experience: 'Experienced fertility specialist',
-    locations: ['Kalyan Nagar', 'Bangalore'],
-    languages: ['Kannada', 'English', 'Hindi'],
-  },
   'Dr. Sowmya Rani Merugu': {
     experience: '10+ years in reproductive medicine & obstetrics',
-    locations: ['Kalyan Nagar', 'Bangalore'],
-    languages: [
-      'English',
-      'Hindi',
-      'Telugu',
-      'Kannada',
-      'Tamil',
-      'Malayalam',
-    ],
+    locations: ['Yelahanka', 'Bangalore'],
+    languages: ['English', 'Hindi', 'Telugu', 'Kannada', 'Tamil', 'Malayalam'],
+  },
+  'Dr. Manasa K A': {
+    experience: 'Experienced fertility specialist',
+    locations: ['Davanagere', 'Karnataka'],
+    languages: ['English', 'Hindi', 'Kannada', 'Telugu'],
+  },
+  'Dr. Sahana M': {
+    experience: 'Experienced fertility specialist',
+    locations: ['Hosur'],
+    languages: ['Kannada', 'English', 'Tamil'],
   },
 };
 
