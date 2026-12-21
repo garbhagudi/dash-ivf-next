@@ -2148,7 +2148,7 @@ export const doctors = [
   },
   {
     name: 'Dr. Sahana Natarajan',
-    qualification: 'MBBS, MS (OBG), FRM',
+    qualification: 'MBBS, MS (OBG)',
     designation: 'Fertility Specialist',
     image: {
       url: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmx2uteughqlb06pot7ep1a13',
@@ -3165,7 +3165,8 @@ export const doctors = [
   },
   {
     name: 'Dr. Shalini Venkatappa',
-    qualification: 'MBBS, MD OBG (PGIMER), DNB (OBG), MNAMS, FRM, MRCOG (UK – LONDON)',
+    qualification:
+      'MBBS, MD OBG (PGIMER), DNB (OBG), MNAMS, FRM, MRCOG (UK – LONDON)',
     designation: 'Fertility Specialist',
     image: {
       url: 'https://ap-south-1.graphassets.com/ATvkR6mxuRke4HGT9LQrhz/cmrdgifnp0i3k07o9cyfzrg6h',
